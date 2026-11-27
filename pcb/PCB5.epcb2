@@ -1,0 +1,983 @@
+{"type":"DOCHEAD","ticket":77673}||{"docType":"SYMBOL","client":"c3405275a56088dd","uuid":"ed11c8ee96298fd4","updateTime":1795760109639,"version":"1786164918000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52083,"id":"META"}||{"title":"PM254R-11-02-H85","description":"","tags":["连接器","排母"],"docType":2,"source":"b5a9c18970644e77be718093b3c62106|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
+{"type":"PART","ticket":2,"id":"PM254R-11-02-H85.1"}||{"BBOX":[-10,-15,10,15],"title":"PM254R-11-02-H85.1"}|
+{"type":"RECT","ticket":3,"id":"e0"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":1,"dotX1":-10,"dotY1":15,"dotX2":10,"dotY2":-15,"radiusX":0,"radiusY":0,"rotation":0,"strokeColor":null,"strokeStyle":"SOLID","fillColor":null,"strokeWidth":1,"fillStyle":"NONE","yAxisDirection":"up"}|
+{"type":"ELLIPSE","ticket":4,"id":"e1"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":2,"centerX":-5,"centerY":10,"radiusX":1.5,"radiusY":-1.5,"rotation":0,"strokeColor":null,"strokeStyle":"SOLID","fillColor":null,"strokeWidth":1,"fillStyle":"NONE","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":5,"id":"placeholder1"}||{"dataType":"PIN","max":1}|
+{"type":"PIN","ticket":6,"id":"e2"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":3,"display":true,"x":-20,"y":5,"length":10,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":7,"id":"e3"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":4,"parentId":"e2","key":"Pin Name","value":"1","keyVisible":false,"valueVisible":true,"x":-6.3,"y":1,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":9.72222,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":8,"id":"e4"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":5,"parentId":"e2","key":"Pin Number","value":"1","keyVisible":false,"valueVisible":true,"x":-10.5,"y":6,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":9.72222,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":9,"id":"e5"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":6,"parentId":"e2","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":6.75,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":10,"id":"placeholder2"}||{"dataType":"PIN","max":3}|
+{"type":"PIN","ticket":11,"id":"e6"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":7,"display":true,"x":-20,"y":-5,"length":10,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":12,"id":"e7"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":8,"parentId":"e6","key":"Pin Name","value":"2","keyVisible":false,"valueVisible":true,"x":-6.3,"y":-9,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":9.72222,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":13,"id":"e8"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":9,"parentId":"e6","key":"Pin Number","value":"2","keyVisible":false,"valueVisible":true,"x":-10.5,"y":-4,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":9.72222,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":14,"id":"e9"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":10,"parentId":"e6","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":6.75,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":15,"id":"placeholder3"}||{"dataType":"ATTR","max":9}|
+{"type":"ATTR","ticket":16,"id":"e10"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":11,"parentId":"","key":"Name","value":"PM254R-11-02-H85","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":6.75,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":17,"id":"e11"}||{"partId":"PM254R-11-02-H85.1","groupId":"","locked":false,"zIndex":12,"parentId":"","key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":6.75,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"SYMBOL","client":"c3405275a56088dd","uuid":"d5a0cddf1c673780","updateTime":1795760109639,"version":"1741163727000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52028,"id":"META"}||{"title":"PZ254R-11-02P","description":"","tags":["连接器","排针"],"docType":2,"source":"830afea8f02f45139ef7b196dc74ffba|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
+{"type":"PART","ticket":2,"id":"PZ254R-11-02P.1"}||{"BBOX":[-10,-15,10,15],"title":"PZ254R-11-02P.1"}|
+{"type":"ATTR","ticket":3,"id":"e1"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":1,"parentId":"","key":"Symbol","value":"PZ254R-11-02P","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":4,"id":"e2"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":2,"parentId":"","key":"Designator","value":"H?","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":5,"id":"placeholder1"}||{"dataType":"RECT","max":2}|
+{"type":"RECT","ticket":6,"id":"e3"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":3,"dotX1":-10,"dotY1":15,"dotX2":10,"dotY2":-15,"radiusX":0,"radiusY":0,"rotation":0,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":7,"id":"placeholder2"}||{"dataType":"ELLIPSE","max":3}|
+{"type":"ELLIPSE","ticket":8,"id":"e4"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":4,"centerX":-5,"centerY":10,"radiusX":1.5,"radiusY":-1.5,"rotation":0,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":9,"id":"placeholder3"}||{"dataType":"PIN","max":4}|
+{"type":"PIN","ticket":10,"id":"e5"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":5,"display":true,"x":-20,"y":5,"length":10,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":11,"id":"e6"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":6,"parentId":"e5","key":"Pin Name","value":"1","keyVisible":false,"valueVisible":true,"x":-6.3,"y":-0.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":12,"id":"e7"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":7,"parentId":"e5","key":"Pin Number","value":"1","keyVisible":false,"valueVisible":true,"x":-10.5,"y":4.08502,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":13,"id":"e8"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":8,"parentId":"e5","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":-20,"y":5,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":14,"id":"placeholder4"}||{"dataType":"PIN","max":3}|
+{"type":"PIN","ticket":15,"id":"e9"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":9,"display":true,"x":-20,"y":-5,"length":10,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":16,"id":"e10"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":10,"parentId":"e9","key":"Pin Name","value":"2","keyVisible":false,"valueVisible":true,"x":-6.3,"y":-10.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":17,"id":"e11"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":11,"parentId":"e9","key":"Pin Number","value":"2","keyVisible":false,"valueVisible":true,"x":-10.5,"y":-5.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":18,"id":"e12"}||{"partId":"PZ254R-11-02P.1","groupId":"","locked":false,"zIndex":12,"parentId":"e9","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":-20,"y":-5,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"SYMBOL","client":"c3405275a56088dd","uuid":"e498cda5e0649fa1","updateTime":1795760109639,"version":"1744739389000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52098,"id":"META"}||{"title":"GH1.25-2P卧贴_C9900015099","description":"","tags":[],"docType":2,"source":"c51c76c2835e4387bfd145d403b28182|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
+{"type":"PART","ticket":2,"id":"GH1.25-2P卧贴_C9900015099.1"}||{"BBOX":[-10,-25,10,25],"title":"GH1.25-2P卧贴_C9900015099.1"}|
+{"type":"ATTR","ticket":3,"id":"e1"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":1,"parentId":"","key":"Symbol","value":"GH1.25-2P卧贴_C9900015099","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":4,"id":"e2"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":2,"parentId":"","key":"Designator","value":"CN?","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":5,"id":"placeholder1"}||{"dataType":"RECT","max":2}|
+{"type":"RECT","ticket":6,"id":"e3"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":3,"dotX1":-10,"dotY1":25,"dotX2":10,"dotY2":-25,"radiusX":0,"radiusY":0,"rotation":0,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":7,"id":"placeholder2"}||{"dataType":"ELLIPSE","max":3}|
+{"type":"ELLIPSE","ticket":8,"id":"e4"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":4,"centerX":-5,"centerY":20,"radiusX":1.5,"radiusY":-1.5,"rotation":0,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":9,"id":"placeholder3"}||{"dataType":"PIN","max":4}|
+{"type":"PIN","ticket":10,"id":"e5"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":5,"display":true,"x":-20,"y":5,"length":10,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":11,"id":"e6"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":6,"parentId":"e5","key":"Pin Name","value":"1","keyVisible":false,"valueVisible":true,"x":-6.3,"y":-0.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":12,"id":"e7"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":7,"parentId":"e5","key":"Pin Number","value":"1","keyVisible":false,"valueVisible":true,"x":-10.5,"y":4.08502,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":13,"id":"e8"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":8,"parentId":"e5","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":-20,"y":5,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":14,"id":"placeholder4"}||{"dataType":"PIN","max":3}|
+{"type":"PIN","ticket":15,"id":"e9"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":9,"display":true,"x":-20,"y":-5,"length":10,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":16,"id":"e10"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":10,"parentId":"e9","key":"Pin Name","value":"2","keyVisible":false,"valueVisible":true,"x":-6.3,"y":-10.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":17,"id":"e11"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":11,"parentId":"e9","key":"Pin Number","value":"2","keyVisible":false,"valueVisible":true,"x":-10.5,"y":-5.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":18,"id":"e12"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":12,"parentId":"e9","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":-20,"y":-5,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":19,"id":"placeholder5"}||{"dataType":"PIN","max":3}|
+{"type":"PIN","ticket":20,"id":"e13"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":13,"display":true,"x":5,"y":35,"length":10,"rotation":270,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":21,"id":"e14"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":14,"parentId":"e13","key":"Pin Name","value":"3","keyVisible":false,"valueVisible":true,"x":9,"y":19.38502,"rotation":90,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":22,"id":"e15"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":15,"parentId":"e13","key":"Pin Number","value":"3","keyVisible":false,"valueVisible":true,"x":4,"y":23.58502,"rotation":90,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":23,"id":"e16"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":16,"parentId":"e13","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":5,"y":35,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":24,"id":"placeholder6"}||{"dataType":"PIN","max":3}|
+{"type":"PIN","ticket":25,"id":"e17"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":17,"display":true,"x":5,"y":-35,"length":10,"rotation":90,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":26,"id":"e18"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":18,"parentId":"e17","key":"Pin Name","value":"4","keyVisible":false,"valueVisible":true,"x":9,"y":-23.21498,"rotation":90,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":27,"id":"e19"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":19,"parentId":"e17","key":"Pin Number","value":"4","keyVisible":false,"valueVisible":true,"x":4,"y":-27.41498,"rotation":90,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":28,"id":"e20"}||{"partId":"GH1.25-2P卧贴_C9900015099.1","groupId":"","locked":false,"zIndex":20,"parentId":"e17","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":5,"y":-35,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"FOOTPRINT","client":"c3405275a56088dd","uuid":"9e7a75ff06acebf8","updateTime":1795760109639,"version":"1760321986000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52084,"id":"META"}||{"title":"HDR-TH_2P-P2.54-H-F-W10.2-N","description":"","tags":["HDR-TH"],"source":"1a9798526ae54a1096ccb98693260896|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"LAYER","ticket":1,"id":"[\"LAYER\",1]"}||{"layerType":"TOP","layerName":"Top Layer","use":true,"show":true,"locked":false,"activeColor":"#FF0000","activateTransparency":1,"inactiveColor":"#7F0000","inactiveTransparency":1}|
+{"type":"LAYER","ticket":2,"id":"[\"LAYER\",2]"}||{"layerType":"BOTTOM","layerName":"Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0000FF","activateTransparency":1,"inactiveColor":"#00007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":3,"id":"[\"LAYER\",3]"}||{"layerType":"TOP_SILK","layerName":"Top Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#FFCC00","activateTransparency":1,"inactiveColor":"#7F6600","inactiveTransparency":1}|
+{"type":"LAYER","ticket":4,"id":"[\"LAYER\",4]"}||{"layerType":"BOT_SILK","layerName":"Bottom Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#66CC33","activateTransparency":1,"inactiveColor":"#336619","inactiveTransparency":1}|
+{"type":"LAYER","ticket":5,"id":"[\"LAYER\",7]"}||{"layerType":"TOP_PASTE_MASK","layerName":"Top Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#808080","activateTransparency":1,"inactiveColor":"#404040","inactiveTransparency":1}|
+{"type":"LAYER","ticket":6,"id":"[\"LAYER\",8]"}||{"layerType":"BOT_PASTE_MASK","layerName":"Bottom Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800000","activateTransparency":1,"inactiveColor":"#400000","inactiveTransparency":1}|
+{"type":"LAYER","ticket":7,"id":"[\"LAYER\",5]"}||{"layerType":"TOP_SOLDER_MASK","layerName":"Top Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800080","activateTransparency":1,"inactiveColor":"#400040","inactiveTransparency":1}|
+{"type":"LAYER","ticket":8,"id":"[\"LAYER\",6]"}||{"layerType":"BOT_SOLDER_MASK","layerName":"Bottom Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#AA00FF","activateTransparency":1,"inactiveColor":"#55007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":9,"id":"[\"LAYER\",13]"}||{"layerType":"DOCUMENT","layerName":"Document Layer","use":true,"show":true,"locked":false,"activeColor":"#FFFFFF","activateTransparency":1,"inactiveColor":"#7F7F7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":10,"id":"[\"LAYER\",11]"}||{"layerType":"OUTLINE","layerName":"Board Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#FF00FF","activateTransparency":1,"inactiveColor":"#7F007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":11,"id":"[\"LAYER\",12]"}||{"layerType":"MULTI","layerName":"Multi-Layer","use":true,"show":true,"locked":false,"activeColor":"#C0C0C0","activateTransparency":1,"inactiveColor":"#606060","inactiveTransparency":1}|
+{"type":"LAYER","ticket":12,"id":"[\"LAYER\",9]"}||{"layerType":"TOP_ASSEMBLY","layerName":"Top Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#33CC99","activateTransparency":1,"inactiveColor":"#19664C","inactiveTransparency":1}|
+{"type":"LAYER","ticket":13,"id":"[\"LAYER\",10]"}||{"layerType":"BOT_ASSEMBLY","layerName":"Bottom Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#5555FF","activateTransparency":1,"inactiveColor":"#2A2A7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":14,"id":"[\"LAYER\",14]"}||{"layerType":"MECHANICAL","layerName":"Mechanical Layer","use":true,"show":true,"locked":false,"activeColor":"#F022F0","activateTransparency":1,"inactiveColor":"#781178","inactiveTransparency":1}|
+{"type":"LAYER","ticket":15,"id":"[\"LAYER\",52]"}||{"layerType":"COMPONENT_MODEL","layerName":"Component Model Layer","use":true,"show":true,"locked":false,"activeColor":"#FFFFFF","activateTransparency":1,"inactiveColor":"#7F7F7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":16,"id":"[\"LAYER\",48]"}||{"layerType":"COMPONENT_SHAPE","layerName":"Component Shape Layer","use":true,"show":true,"locked":false,"activeColor":"#00CCCC","activateTransparency":1,"inactiveColor":"#006666","inactiveTransparency":1}|
+{"type":"LAYER","ticket":17,"id":"[\"LAYER\",51]"}||{"layerType":"PIN_FLOATING","layerName":"Pin Floating Layer","use":true,"show":true,"locked":false,"activeColor":"#FF99FF","activateTransparency":1,"inactiveColor":"#7F4C7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":18,"id":"[\"LAYER\",49]"}||{"layerType":"COMPONENT_MARKING","layerName":"Component Marking Layer","use":true,"show":true,"locked":false,"activeColor":"#66FFCC","activateTransparency":1,"inactiveColor":"#337F66","inactiveTransparency":1}|
+{"type":"LAYER","ticket":19,"id":"[\"LAYER\",50]"}||{"layerType":"PIN_SOLDERING","layerName":"Pin Soldering Layer","use":true,"show":true,"locked":false,"activeColor":"#CC9999","activateTransparency":1,"inactiveColor":"#664C4C","inactiveTransparency":1}|
+{"type":"ACTIVE_LAYER","ticket":21,"id":"ACTIVE_LAYER"}||{"layerId":1}|
+{"type":"CANVAS","ticket":22,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":10,"gridYSize":10,"snapXSize":0.03937,"snapYSize":0.03937,"gridType":"NONE","multiGridType":"NONE","highlightValue":0.5,"layerBrightness":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":23,"id":"placeholder1"}||{"dataType":"FILL","max":1}|
+{"type":"FILL","ticket":24,"id":"e1"}||{"groupId":0,"netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-109.842,-393.7,2.362]],"locked":false,"zIndex":1,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":25,"id":"e2"}||{"groupId":0,"netName":"","layerId":13,"width":0.2,"fillStyle":"SOLID","path":[[-105.236,-60.63,"L",-105.236,-388.306,104.842,-388.306,104.842,-59.055,"ARC",-180,114.842,-59.055,"L",114.842,-393.306,"ARC",-90,109.842,-398.306,"L",-110.236,-398.306,"ARC",-90,-115.236,-393.306,"L",-115.236,-60.63,"ARC",-180,-105.236,-60.63]],"locked":false,"zIndex":2,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":26,"id":"e3"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[-62.598,7.874,"L",-37.402,7.874,-37.402,-7.874,-62.598,-7.874,-62.598,7.874]],"locked":false,"zIndex":3,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":27,"id":"e4"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[37.402,7.874,"L",62.598,7.874,62.598,-7.874,37.402,-7.874,37.402,7.874]],"locked":false,"zIndex":4,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":28,"id":"e5"}||{"groupId":0,"netName":"","layerId":51,"width":0.2,"fillStyle":"SOLID","path":[[-62.598,7.874,"L",-37.402,7.874,-37.402,-60.236,-62.598,-60.236,-62.598,7.874]],"locked":false,"zIndex":5,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":29,"id":"e6"}||{"groupId":0,"netName":"","layerId":51,"width":0.2,"fillStyle":"SOLID","path":[[37.404,7.874,"L",62.599,7.874,62.599,-60.236,37.404,-60.236,37.404,7.874]],"locked":false,"zIndex":6,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":30,"id":"placeholder2"}||{"dataType":"POLY","max":7}|
+{"type":"POLY","ticket":31,"id":"e7"}||{"groupId":0,"netName":"","layerId":48,"width":2,"path":[-109.842,-393.7,"L",-109.842,-59.055,109.843,-59.055,109.843,-393.7,-109.842,-393.7],"locked":false,"zIndex":7,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":32,"id":"e8"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-109.842,-59.055,"L",109.843,-59.055,109.843,-393.7,-109.842,-393.7,-109.842,-59.055],"locked":false,"zIndex":8,"polyType":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":33,"id":"placeholder3"}||{"dataType":"PAD","max":9}|
+{"type":"PAD","ticket":34,"id":"e9"}||{"groupId":0,"netName":"","layerId":12,"num":"1","centerX":-50,"centerY":0,"padAngle":0,"hole":{"holeType":"ROUND","width":40.158,"height":40.158},"defaultPad":{"padType":"ELLIPSE","width":62.992,"height":62.992},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":1.9689999999999999,"bottomSolderExpansion":1.9689999999999999,"topPasteExpansion":0,"bottomPasteExpansion":0,"locked":false,"zIndex":9,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":35,"id":"e10"}||{"groupId":0,"netName":"","layerId":12,"num":"2","centerX":50,"centerY":0,"padAngle":0,"hole":{"holeType":"ROUND","width":40.158,"height":40.158},"defaultPad":{"padType":"ELLIPSE","width":62.992,"height":62.992},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":1.9689999999999999,"bottomSolderExpansion":1.9689999999999999,"topPasteExpansion":0,"bottomPasteExpansion":0,"locked":false,"zIndex":10,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"ELE_PLACEHOLDER","ticket":36,"id":"placeholder4"}||{"dataType":"ATTR","max":11}|
+{"type":"ATTR","ticket":37,"id":"e11"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"HDR-TH_2P-P2.54-H-F-W10.2-N","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":11}|
+{"type":"ATTR","ticket":38,"id":"e12"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":12}|
+{"type":"NET","ticket":39,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"FOOTPRINT","client":"c3405275a56088dd","uuid":"7ffcccfdf6d961fa","updateTime":1795760109639,"version":"1661235272000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52029,"id":"META"}||{"title":"HDR-TH_2P-P2.54-H-M-W10.4","description":";弯插,P=2.54mm;插件,P=2.54mm","tags":["HDR-TH"],"source":"166871f9dad643dc9f953d8573b4ca44|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"LAYER","ticket":1,"id":"[\"LAYER\",1]"}||{"layerType":"TOP","layerName":"Top Layer","use":true,"show":true,"locked":false,"activeColor":"#FF0000","activateTransparency":1,"inactiveColor":"#7F0000","inactiveTransparency":1}|
+{"type":"LAYER","ticket":2,"id":"[\"LAYER\",2]"}||{"layerType":"BOTTOM","layerName":"Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0000FF","activateTransparency":1,"inactiveColor":"#00007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":3,"id":"[\"LAYER\",3]"}||{"layerType":"TOP_SILK","layerName":"Top Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#FFCC00","activateTransparency":1,"inactiveColor":"#7F6600","inactiveTransparency":1}|
+{"type":"LAYER","ticket":4,"id":"[\"LAYER\",4]"}||{"layerType":"BOT_SILK","layerName":"Bottom Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#66CC33","activateTransparency":1,"inactiveColor":"#336619","inactiveTransparency":1}|
+{"type":"LAYER","ticket":5,"id":"[\"LAYER\",7]"}||{"layerType":"TOP_PASTE_MASK","layerName":"Top Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#808080","activateTransparency":1,"inactiveColor":"#404040","inactiveTransparency":1}|
+{"type":"LAYER","ticket":6,"id":"[\"LAYER\",8]"}||{"layerType":"BOT_PASTE_MASK","layerName":"Bottom Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800000","activateTransparency":1,"inactiveColor":"#400000","inactiveTransparency":1}|
+{"type":"LAYER","ticket":7,"id":"[\"LAYER\",5]"}||{"layerType":"TOP_SOLDER_MASK","layerName":"Top Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800080","activateTransparency":1,"inactiveColor":"#400040","inactiveTransparency":1}|
+{"type":"LAYER","ticket":8,"id":"[\"LAYER\",6]"}||{"layerType":"BOT_SOLDER_MASK","layerName":"Bottom Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#AA00FF","activateTransparency":1,"inactiveColor":"#55007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":9,"id":"[\"LAYER\",13]"}||{"layerType":"DOCUMENT","layerName":"Document Layer","use":true,"show":true,"locked":false,"activeColor":"#FFFFFF","activateTransparency":1,"inactiveColor":"#7F7F7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":10,"id":"[\"LAYER\",11]"}||{"layerType":"OUTLINE","layerName":"Board Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#FF00FF","activateTransparency":1,"inactiveColor":"#7F007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":11,"id":"[\"LAYER\",12]"}||{"layerType":"MULTI","layerName":"Multi-Layer","use":true,"show":true,"locked":false,"activeColor":"#C0C0C0","activateTransparency":1,"inactiveColor":"#606060","inactiveTransparency":1}|
+{"type":"LAYER","ticket":12,"id":"[\"LAYER\",9]"}||{"layerType":"TOP_ASSEMBLY","layerName":"Top Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#33CC99","activateTransparency":1,"inactiveColor":"#19664C","inactiveTransparency":1}|
+{"type":"LAYER","ticket":13,"id":"[\"LAYER\",10]"}||{"layerType":"BOT_ASSEMBLY","layerName":"Bottom Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#5555FF","activateTransparency":1,"inactiveColor":"#2A2A7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":14,"id":"[\"LAYER\",14]"}||{"layerType":"MECHANICAL","layerName":"Mechanical Layer","use":true,"show":true,"locked":false,"activeColor":"#F022F0","activateTransparency":1,"inactiveColor":"#781178","inactiveTransparency":1}|
+{"type":"LAYER","ticket":15,"id":"[\"LAYER\",52]"}||{"layerType":"COMPONENT_MODEL","layerName":"Component Model Layer","use":true,"show":true,"locked":false,"activeColor":"#FFFFFF","activateTransparency":1,"inactiveColor":"#7F7F7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":16,"id":"[\"LAYER\",48]"}||{"layerType":"COMPONENT_SHAPE","layerName":"Component Shape Layer","use":true,"show":true,"locked":false,"activeColor":"#00CCCC","activateTransparency":1,"inactiveColor":"#006666","inactiveTransparency":1}|
+{"type":"LAYER","ticket":17,"id":"[\"LAYER\",51]"}||{"layerType":"PIN_FLOATING","layerName":"Pin Floating Layer","use":true,"show":true,"locked":false,"activeColor":"#FF99FF","activateTransparency":1,"inactiveColor":"#7F4C7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":18,"id":"[\"LAYER\",49]"}||{"layerType":"COMPONENT_MARKING","layerName":"Component Marking Layer","use":true,"show":true,"locked":false,"activeColor":"#66FFCC","activateTransparency":1,"inactiveColor":"#337F66","inactiveTransparency":1}|
+{"type":"LAYER","ticket":19,"id":"[\"LAYER\",50]"}||{"layerType":"PIN_SOLDERING","layerName":"Pin Soldering Layer","use":true,"show":true,"locked":false,"activeColor":"#CC9999","activateTransparency":1,"inactiveColor":"#664C4C","inactiveTransparency":1}|
+{"type":"ACTIVE_LAYER","ticket":21,"id":"ACTIVE_LAYER"}||{"layerId":1}|
+{"type":"CANVAS","ticket":22,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":10,"gridYSize":10,"snapXSize":0.03937,"snapYSize":0.03937,"gridType":"NONE","multiGridType":"NONE","highlightValue":0.5,"layerBrightness":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":23,"id":"placeholder1"}||{"dataType":"FILL","max":1}|
+{"type":"FILL","ticket":24,"id":"e1"}||{"groupId":0,"netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-100,-396.062,2.362]],"locked":false,"zIndex":1,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":25,"id":"e2"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[37.402,12.598,"L",62.598,12.598,62.598,-12.598,37.402,-12.598,37.402,12.598]],"locked":false,"zIndex":2,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":26,"id":"e3"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[-62.598,12.598,"L",-37.402,12.598,-37.402,-12.598,-62.598,-12.598,-62.598,12.598]],"locked":false,"zIndex":3,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":27,"id":"e4"}||{"groupId":0,"netName":"","layerId":51,"width":0.2,"fillStyle":"SOLID","path":[[37.389,-66.085,"L",37.389,12.655,62.586,12.655,62.586,-66.085,37.389,-66.085]],"locked":false,"zIndex":4,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":28,"id":"e5"}||{"groupId":0,"netName":"","layerId":51,"width":0.2,"fillStyle":"SOLID","path":[[-62.606,-66.087,"L",-62.606,12.654,-37.409,12.654,-37.409,-66.087,-62.606,-66.087]],"locked":false,"zIndex":5,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":29,"id":"placeholder2"}||{"dataType":"FILL","max":15}|
+{"type":"FILL","ticket":30,"id":"e21"}||{"groupId":0,"netName":"","layerId":13,"width":0.2,"fillStyle":"SOLID","path":[[-65.945,-173.819,"L",-32.48,-173.819,-32.48,-390.747,-65.945,-390.747,-65.945,-173.819]],"locked":false,"zIndex":21,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":31,"id":"e22"}||{"groupId":0,"netName":"","layerId":13,"width":0.2,"fillStyle":"SOLID","path":[[35.827,-176.771,"L",69.292,-176.771,69.292,-393.7,35.827,-393.7,35.827,-176.771]],"locked":false,"zIndex":22,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":32,"id":"placeholder3"}||{"dataType":"POLY","max":6}|
+{"type":"POLY","ticket":33,"id":"e6"}||{"groupId":0,"netName":"","layerId":48,"width":2,"path":[-90.551,-61.024,"L",-9.449,-61.024,-9.449,-81.102,9.843,-81.102,9.843,-61.024,90.157,-61.024,90.157,-80.709,100.394,-80.709,100.394,-159.842,62.598,-159.842,62.598,-395.669,37.795,-395.669,37.795,-159.449,-37.795,-159.449,-37.795,-396.062,-62.992,-396.062,-62.992,-394.881,-62.598,-394.881,-62.598,-159.449,-100,-159.449,-100,-80.709,-90.157,-80.709,-90.551,-61.024],"locked":false,"zIndex":6,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":34,"id":"e7"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[35.398,-173.228,"L",35.398,-393.555],"locked":false,"zIndex":7,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":35,"id":"e8"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[35.398,-393.555,"L",51.292,-409.448],"locked":false,"zIndex":8,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":36,"id":"e9"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[107.874,-73.228,"L",107.874,-173.228],"locked":false,"zIndex":9,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":37,"id":"e10"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-107.874,-73.228,"L",107.874,-73.228],"locked":false,"zIndex":10,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":38,"id":"e11"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[69.292,-173.228,"L",69.292,-394.448],"locked":false,"zIndex":11,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":39,"id":"e12"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[69.292,-394.448,"L",54.292,-409.448],"locked":false,"zIndex":12,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":40,"id":"e13"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-66.965,-173.228,"L",-66.965,-393.555],"locked":false,"zIndex":13,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":41,"id":"e14"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-33.071,-173.228,"L",-33.071,-394.448],"locked":false,"zIndex":14,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":42,"id":"e15"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-66.965,-173.228,"L",-66.965,-393.555],"locked":false,"zIndex":15,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":43,"id":"e16"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-66.965,-393.555,"L",-51.072,-409.448],"locked":false,"zIndex":16,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":44,"id":"e17"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-33.071,-173.228,"L",-33.071,-394.448],"locked":false,"zIndex":17,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":45,"id":"e18"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-33.071,-394.448,"L",-48.071,-409.448],"locked":false,"zIndex":18,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":46,"id":"e19"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-107.874,-173.228,"L",107.874,-173.228],"locked":false,"zIndex":19,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":47,"id":"e20"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-107.874,-173.228,"L",-107.874,-73.228],"locked":false,"zIndex":20,"polyType":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":48,"id":"placeholder4"}||{"dataType":"PAD","max":23}|
+{"type":"PAD","ticket":49,"id":"e23"}||{"groupId":0,"netName":"","layerId":12,"num":"1","centerX":-50,"centerY":0,"padAngle":0,"hole":{"holeType":"ROUND","width":43.308,"height":43.308},"defaultPad":{"padType":"RECT","width":70.866,"height":70.866,"radius":0},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":23,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":50,"id":"e24"}||{"groupId":0,"netName":"","layerId":12,"num":"2","centerX":50,"centerY":0,"padAngle":0,"hole":{"holeType":"ROUND","width":43.308,"height":43.308},"defaultPad":{"padType":"ELLIPSE","width":70.866,"height":70.866},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":24,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"ELE_PLACEHOLDER","ticket":51,"id":"placeholder5"}||{"dataType":"ATTR","max":25}|
+{"type":"ATTR","ticket":52,"id":"e25"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"HDR-TH_2P-P2.54-H-M-W10.4","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":25}|
+{"type":"ATTR","ticket":53,"id":"e26"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":26}|
+{"type":"NET","ticket":54,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"FOOTPRINT","client":"c3405275a56088dd","uuid":"8f77e5906b2b8a6b","updateTime":1795760109639,"version":"1670233995000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52099,"id":"META"}||{"title":"CONN-SMD_2P-P1.25_X1251WRS-02HF-LPSW","description":";SMD,P=1.25mm;GH1_25-2P;GH1.25-2P卧贴","tags":["CONN-SMD"],"source":"dc4e295588d942b39b0883ccf4e0c767|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"LAYER","ticket":1,"id":"[\"LAYER\",1]"}||{"layerType":"TOP","layerName":"Top Layer","use":true,"show":true,"locked":false,"activeColor":"#FF0000","activateTransparency":1,"inactiveColor":"#7F0000","inactiveTransparency":1}|
+{"type":"LAYER","ticket":2,"id":"[\"LAYER\",2]"}||{"layerType":"BOTTOM","layerName":"Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0000FF","activateTransparency":1,"inactiveColor":"#00007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":3,"id":"[\"LAYER\",3]"}||{"layerType":"TOP_SILK","layerName":"Top Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#FFCC00","activateTransparency":1,"inactiveColor":"#7F6600","inactiveTransparency":1}|
+{"type":"LAYER","ticket":4,"id":"[\"LAYER\",4]"}||{"layerType":"BOT_SILK","layerName":"Bottom Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#66CC33","activateTransparency":1,"inactiveColor":"#336619","inactiveTransparency":1}|
+{"type":"LAYER","ticket":5,"id":"[\"LAYER\",7]"}||{"layerType":"TOP_PASTE_MASK","layerName":"Top Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#808080","activateTransparency":1,"inactiveColor":"#404040","inactiveTransparency":1}|
+{"type":"LAYER","ticket":6,"id":"[\"LAYER\",8]"}||{"layerType":"BOT_PASTE_MASK","layerName":"Bottom Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800000","activateTransparency":1,"inactiveColor":"#400000","inactiveTransparency":1}|
+{"type":"LAYER","ticket":7,"id":"[\"LAYER\",5]"}||{"layerType":"TOP_SOLDER_MASK","layerName":"Top Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800080","activateTransparency":1,"inactiveColor":"#400040","inactiveTransparency":1}|
+{"type":"LAYER","ticket":8,"id":"[\"LAYER\",6]"}||{"layerType":"BOT_SOLDER_MASK","layerName":"Bottom Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#AA00FF","activateTransparency":1,"inactiveColor":"#55007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":9,"id":"[\"LAYER\",13]"}||{"layerType":"DOCUMENT","layerName":"Document Layer","use":true,"show":true,"locked":false,"activeColor":"#FFFFFF","activateTransparency":1,"inactiveColor":"#7F7F7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":10,"id":"[\"LAYER\",11]"}||{"layerType":"OUTLINE","layerName":"Board Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#FF00FF","activateTransparency":1,"inactiveColor":"#7F007F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":11,"id":"[\"LAYER\",12]"}||{"layerType":"MULTI","layerName":"Multi-Layer","use":true,"show":true,"locked":false,"activeColor":"#C0C0C0","activateTransparency":1,"inactiveColor":"#606060","inactiveTransparency":1}|
+{"type":"LAYER","ticket":12,"id":"[\"LAYER\",9]"}||{"layerType":"TOP_ASSEMBLY","layerName":"Top Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#33CC99","activateTransparency":1,"inactiveColor":"#19664C","inactiveTransparency":1}|
+{"type":"LAYER","ticket":13,"id":"[\"LAYER\",10]"}||{"layerType":"BOT_ASSEMBLY","layerName":"Bottom Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#5555FF","activateTransparency":1,"inactiveColor":"#2A2A7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":14,"id":"[\"LAYER\",14]"}||{"layerType":"MECHANICAL","layerName":"Mechanical Layer","use":true,"show":true,"locked":false,"activeColor":"#F022F0","activateTransparency":1,"inactiveColor":"#781178","inactiveTransparency":1}|
+{"type":"LAYER","ticket":15,"id":"[\"LAYER\",52]"}||{"layerType":"COMPONENT_MODEL","layerName":"Component Model Layer","use":true,"show":true,"locked":false,"activeColor":"#FFFFFF","activateTransparency":1,"inactiveColor":"#7F7F7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":16,"id":"[\"LAYER\",48]"}||{"layerType":"COMPONENT_SHAPE","layerName":"Component Shape Layer","use":true,"show":true,"locked":false,"activeColor":"#00CCCC","activateTransparency":1,"inactiveColor":"#006666","inactiveTransparency":1}|
+{"type":"LAYER","ticket":17,"id":"[\"LAYER\",51]"}||{"layerType":"PIN_FLOATING","layerName":"Pin Floating Layer","use":true,"show":true,"locked":false,"activeColor":"#FF99FF","activateTransparency":1,"inactiveColor":"#7F4C7F","inactiveTransparency":1}|
+{"type":"LAYER","ticket":18,"id":"[\"LAYER\",49]"}||{"layerType":"COMPONENT_MARKING","layerName":"Component Marking Layer","use":true,"show":true,"locked":false,"activeColor":"#66FFCC","activateTransparency":1,"inactiveColor":"#337F66","inactiveTransparency":1}|
+{"type":"LAYER","ticket":19,"id":"[\"LAYER\",50]"}||{"layerType":"PIN_SOLDERING","layerName":"Pin Soldering Layer","use":true,"show":true,"locked":false,"activeColor":"#CC9999","activateTransparency":1,"inactiveColor":"#664C4C","inactiveTransparency":1}|
+{"type":"ACTIVE_LAYER","ticket":21,"id":"ACTIVE_LAYER"}||{"layerId":1}|
+{"type":"CANVAS","ticket":22,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":10,"gridYSize":10,"snapXSize":0.003937,"snapYSize":0.003937,"gridType":"NONE","multiGridType":"NONE","highlightValue":0.5,"layerBrightness":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":23,"id":"placeholder1"}||{"dataType":"FILL","max":1}|
+{"type":"FILL","ticket":24,"id":"e1"}||{"groupId":0,"netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-113.185,76.62,2.361]],"locked":false,"zIndex":1,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":25,"id":"placeholder2"}||{"dataType":"FILL","max":13}|
+{"type":"FILL","ticket":26,"id":"e15"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[20.668,76.616,"L",28.542,76.616,28.542,41.182,20.668,41.182,20.668,76.616]],"locked":false,"zIndex":15,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":27,"id":"e16"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[-28.542,76.616,"L",-20.668,76.616,-20.668,41.182,-28.542,41.182,-28.542,76.616]],"locked":false,"zIndex":16,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":28,"id":"e17"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[-105.315,-37.557,"L",-97.441,-37.557,-97.441,-108.423,-105.315,-108.423,-105.315,-37.557]],"locked":false,"zIndex":17,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":29,"id":"e18"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[97.443,-37.557,"L",105.317,-37.557,105.317,-108.423,97.443,-108.423,97.443,-37.557]],"locked":false,"zIndex":18,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":30,"id":"placeholder3"}||{"dataType":"POLY","max":2}|
+{"type":"POLY","ticket":31,"id":"e2"}||{"groupId":0,"netName":"","layerId":13,"width":10,"path":["CIRCLE",-22.475,68.03,5],"locked":false,"zIndex":2,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":32,"id":"e3"}||{"groupId":0,"netName":"","layerId":48,"width":2,"path":[-113.188,-116.297,"L",-113.188,45.12,113.19,45.12,113.19,-116.297,-113.188,-116.297],"locked":false,"zIndex":3,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":33,"id":"e4"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-68.658,-116.26,"L",68.657,-116.26],"locked":false,"zIndex":4,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":34,"id":"e5"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-113.189,45.158,"L",-113.189,-10.743],"locked":false,"zIndex":5,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":35,"id":"e6"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-45.518,45.158,"L",-113.189,45.158],"locked":false,"zIndex":6,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":36,"id":"e7"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[3.696,45.158,"L",-3.697,45.158],"locked":false,"zIndex":7,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":37,"id":"e8"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[113.188,45.158,"L",45.517,45.158],"locked":false,"zIndex":8,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":38,"id":"e9"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[113.188,45.158,"L",113.188,-10.743],"locked":false,"zIndex":9,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":39,"id":"e10"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":["CIRCLE",-55.785,67.48,5],"locked":false,"zIndex":10,"polyType":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":40,"id":"placeholder4"}||{"dataType":"PAD","max":11}|
+{"type":"PAD","ticket":41,"id":"e11"}||{"groupId":0,"netName":"","layerId":1,"num":"1","centerX":-24.605,"centerY":62.99,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":23.622,"height":66.929,"radius":0},"specialPad":[],"padOffsetX":-0.002,"padOffsetY":0,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":11,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":42,"id":"e12"}||{"groupId":0,"netName":"","layerId":1,"num":"2","centerX":24.605,"centerY":62.99,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":23.622,"height":66.929,"radius":0},"specialPad":[],"padOffsetX":0.001,"padOffsetY":0,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":12,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":43,"id":"e13"}||{"groupId":0,"netName":"","layerId":1,"num":"3","centerX":97.445,"centerY":-62.99,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":39.37,"height":106.299,"radius":0},"specialPad":[],"padOffsetX":-0.004,"padOffsetY":-0.004,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":13,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":44,"id":"e14"}||{"groupId":0,"netName":"","layerId":1,"num":"4","centerX":-97.445,"centerY":-62.99,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":39.37,"height":106.299,"radius":0},"specialPad":[],"padOffsetX":0.003,"padOffsetY":-0.004,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":14,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"ELE_PLACEHOLDER","ticket":45,"id":"placeholder5"}||{"dataType":"ATTR","max":19}|
+{"type":"ATTR","ticket":46,"id":"e19"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"CONN-SMD_2P-P1.25_X1251WRS-02HF-LPSW","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":19}|
+{"type":"ATTR","ticket":47,"id":"e20"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":20}|
+{"type":"NET","ticket":48,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"DEVICE","client":"c3405275a56088dd","uuid":"433384d5e81cda77","updateTime":1795760109639,"version":"1786165226000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52085,"id":"META"}||{"title":"PM254R-11-02-H85","tags":["连接器","排母"],"source":"55c0f2b318bb43e79d590d7ea5c3980e|0819f05c4eef4c71ace90d822a990e87","images":["https://alimg.szlcsc.com/upload/public/product/middle/20251217/2D031BD78BC19EB2B31C494633966AEC.jpg"],"attributes":{"LCSC Part Name":"1x2P 间距:2.54mm 弯插","Supplier Part":"C53026483","Manufacturer":"XFCN(兴飞)","Manufacturer Part":"PM254R-11-02-H85","Supplier Footprint":"弯插,P=2.54mm","JLCPCB Part Class":"Extended Part","Datasheet":"https://item.szlcsc.com/datasheet/PM254R-11-02-H85/55965916.html","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"ed11c8ee96298fd4","Designator":"U?","Footprint":"9e7a75ff06acebf8","3D Model":"91dafeb016774c5c93003ed9afd52a6b|0819f05c4eef4c71ace90d822a990e87","3D Model Title":"HDR-TH_2P-P2.54-H-F-W10.2-N","3D Model Transform":"220.0783,401.574,0,0,0,0,0,-194.527,-125.984","Holes Structure":"1x2P","Pitch":"2.54mm","Row Spacing":"-","Circular Hole / Square Hole":"方孔","Mounting Type":"弯插","Number of Rows":"单排","Number of Positions":"2P","Current Rating":"3A","Voltage Rating (Max)":"-","Holes Direction":"侧面","Insulation Height":"2.5mm","Contact Material":"-","Contact Plating":"-","Operating Temperature":"-40℃~+105℃","Supplementary Features":"-","PIN Length":"-","Name":"={Manufacturer Part}","Description":"插孔结构:1x2P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:弯插;排数:单排;总孔位数:2P;额定电流:3A;额定电压:-;插孔方向:侧面;塑高:2.5mm;触头材质:-;触头镀层:-;工作温度:-40℃~+105℃;","SymbolName":"{\"name\":\"PM254R-11-02-H85\",\"uuid\":\"ed11c8ee96298fd4\",\"source\":\"\"}","FootprintName":"{\"name\":\"HDR-TH_2P-P2.54-H-F-W10.2-N\",\"uuid\":\"9e7a75ff06acebf8\",\"source\":\"\"}"}}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"DEVICE","client":"c3405275a56088dd","uuid":"6a1cba898b369fb1","updateTime":1795760109639,"version":"1654803878000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52030,"id":"META"}||{"title":"PZ254R-11-02P","tags":["连接器","排针"],"source":"118de174bb484b60a60d4e7ac026afa6|0819f05c4eef4c71ace90d822a990e87","images":["https://alimg.szlcsc.com/upload/public/product/middle/20240304/9D00BE776894F63D373468671FDC34C3.jpg"],"attributes":{"LCSC Part Name":"1x2P 间距:2.54mm 方针 弯插","Supplier Part":"C492410","Manufacturer":"XFCN(兴飞)","Manufacturer Part":"PZ254R-11-02P","Supplier Footprint":"弯插,P=2.54mm","JLCPCB Part Class":"Extended Part","Datasheet":"https://item.szlcsc.com/datasheet/PZ254R-11-02P/502966.html","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"d5a0cddf1c673780","Designator":"H?","Footprint":"7ffcccfdf6d961fa","3D Model":"7f8eef78e7c94d4693055d9f6a57d156|0819f05c4eef4c71ace90d822a990e87","3D Model Title":"HDR-TH_2P-P2.54-M-WI-1X2P","3D Model Transform":"200,409.448,0,0,0,0,0,-190.945,-118.11","Pin Structure":"1x2P","Pitch":"2.54mm","Row Spacing":"-","Circluar Pins/Square Pins":"方针","Mounting Type":"弯插","Number of Rows":"单排","Number of Pins":"2P","Current Rating":"3A","Voltage Rating (Max)":"250V","Length of Mating Pin":"6mm","Insulation Height":"2.5mm","Length of End Connection Pin":"-","Contact Material":"黄铜","Contact Plating":"-","Operating Temperature":"-40℃~+105℃","Color":"黑色","Name":"={Manufacturer Part}","Description":"插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:弯插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:-;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;","SymbolName":"{\"name\":\"PZ254R-11-02P\",\"uuid\":\"d5a0cddf1c673780\",\"source\":\"\"}","FootprintName":"{\"name\":\"HDR-TH_2P-P2.54-H-M-W10.4\",\"uuid\":\"7ffcccfdf6d961fa\",\"source\":\"\"}"}}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"DEVICE","client":"c3405275a56088dd","uuid":"ed38ffeed26f96e6","updateTime":1795760109639,"version":"1656447963000","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":52100,"id":"META"}||{"title":"GH1.25-2P卧贴_C9900015099","tags":[],"source":"46afdcb3beb24be5bce6116aadc7e197|0819f05c4eef4c71ace90d822a990e87","images":[],"attributes":{"LCSC Part Name":"GH1.25-2P卧贴","Supplier Part":"C9900015099","Manufacturer":"","Manufacturer Part":"GH1.25-2P卧贴","Supplier Footprint":"GH1.25-2P卧贴","JLCPCB Part Class":"Extended Part","Datasheet":"","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"e498cda5e0649fa1","Designator":"CN?","Footprint":"8f77e5906b2b8a6b","3D Model":"dbecf4c343244a1e903fd8658ee1ce26|0819f05c4eef4c71ace90d822a990e87","3D Model Title":"CONN-SMD_GH1.25-WS-2P","3D Model Transform":"226.378,191.3382,0,0,0,0,0,-18.779,0","Name":"={Manufacturer Part}","Description":"","SymbolName":"{\"name\":\"GH1.25-2P卧贴_C9900015099\",\"uuid\":\"e498cda5e0649fa1\",\"source\":\"\"}","FootprintName":"{\"name\":\"CONN-SMD_2P-P1.25_X1251WRS-02HF-LPSW\",\"uuid\":\"8f77e5906b2b8a6b\",\"source\":\"\"}"}}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"FONT","client":"c3405275a56088dd","uuid":"FONT","updateTime":1795760109639,"version":"1795760109639","editVersion":"3.2.121","user":{"uuid":"a244b9831bee467dbcdec9b13fb63d6e","nickname":"intel_no","username":"intel_no","avatar":""}}|
+{"type":"FONT","ticket":51968,"id":"[\"左前信号\",\"黑体\",12,10,0,0,0,0]"}||{"width":480,"height":120,"path":[[13.50909,0.49091,"L",13.98182,0.47273,14.43636,0.47273,14.45455,0.56364,14.47273,1.98182,14.47273,3.30909,14.56364,3.32727,15.81818,3.34545,16.98182,3.34545,16.98182,2.56364,16.96364,1.72727,16.90909,1.61818,16.78182,1.56364,16.63636,1.54545,16.23636,1.52727,15.89091,1.52727,15.90909,1.43636,15.96364,1.29091,16.03636,1.12727,16.10909,0.94545,16.16364,0.76364,16.23636,0.6,16.38182,0.54545,16.54545,0.58182,16.90909,0.65455,17.23636,0.72727,17.4,0.78182,17.54545,0.83636,17.65455,0.90909,17.74545,1,17.81818,1.12727,17.87273,1.32727,17.89091,4.34545,17.90909,7.29091,17.92727,7.61818,17.92727,7.89091,17.76364,7.90909,15.61818,7.92727,13.58182,7.89091,13.54091,7.80455,13.52727,7.61818,13.54545,7.32727,13.56364,4.30909,13.54545,1.29091,13.50909,1.07273,13.49091,0.70909,13.50909,0.49091],[14.49091,4.09091,"L",14.47273,4.67273,14.47273,5.23636,16.94545,5.23636,16.96364,5.14545,16.98182,4.56364,16.98182,4.07273,15.74545,4.07273,14.49091,4.09091],[14.52727,5.94545,"L",14.49091,6.01818,14.47273,6.63636,14.47273,7.2,16.98182,7.2,16.98182,5.96364,16.89091,5.94545,15.67273,5.92727,14.52727,5.94545],[26.10909,0.54545,"L",26.61818,0.50909,27.09091,0.50909,27.10909,0.6,27.12727,0.8,27.10909,0.96364,27.09091,5.12727,27.12727,9.30909,27.34545,9.85455,27.43636,10.05455,27.50909,10.21818,27.56364,10.34545,27.76364,10.74545,27.90909,11,27.89091,11.05,27.8,11.09091,27.56364,11.16364,27.36364,11.23636,27.2,11.29091,26.90909,11.4,26.85,11.39091,26.81818,11.32727,26.78182,11.18182,26.72727,11.01818,26.67273,10.8,26.63636,10.63636,26.58182,10.49091,26.52727,10.32727,26.49091,10.2,26.43636,10.05455,26.38182,9.89091,26.27273,9.63636,26.21818,9.49091,26.07273,9.12727,26,8.96364,25.56364,8.09091,25.38182,7.76364,25.16364,7.38182,25.07273,7.25455,24.96364,7.07273,24.85455,6.90909,24.76364,6.78182,24.65455,6.63636,24.54545,6.50909,24.49091,6.41818,24.49545,6.36818,24.65455,6.23636,24.92727,5.96364,25.01818,5.85455,25.10909,5.72727,25.16364,5.70909,25.21818,5.76364,25.43636,6.09091,25.52727,6.25455,25.61818,6.4,25.89091,6.89091,25.96364,7.01818,26.01818,7.10909,26.09091,7.25455,26.18182,7.36364,26.20909,6.66364,26.21818,4.52727,26.2,1.61818,26.16364,1.21818,26.12727,0.74545,26.09091,0.63636,26.10909,0.54545],[42,0.6,"L",42.07727,0.55909,42.23636,0.54545,42.49091,0.56364,42.85455,0.6,43.29091,0.63636,43.65455,0.67273,43.83636,0.70909,44.07273,0.74545,44.23636,0.78182,44.52727,0.85455,44.67273,0.92727,44.8,1.03636,44.89091,1.12727,45,1.25455,45.09091,1.41818,45.16364,1.58182,45.21818,1.76364,45.25455,1.90909,45.32727,2.27273,45.36364,2.49091,45.4,2.74545,45.43636,2.92727,45.45455,3.09091,45.47273,3.21818,45.50909,3.36364,45.52727,3.54545,45.56364,3.70909,45.63636,4.14545,45.67273,4.32727,45.67273,4.43636,45.50909,4.45455,42.85455,4.47273,40.30909,4.45455,40.21818,4.47273,40.2,4.6,40.30909,4.96364,40.34545,5.10909,40.4,5.27273,40.45455,5.47273,40.50909,5.63636,40.54545,5.78182,40.57727,5.84091,40.67273,5.87273,43.43636,5.89091,46.12727,5.87273,46.89091,5.83636,47.07273,5.81818,47.18182,5.83636,47.25455,5.89091,47.29545,6.02273,47.30909,6.27273,47.29545,6.51818,47.25455,6.63636,47.12273,6.67727,46.83636,6.69091,46.41818,6.67273,41.96364,6.65455,37.50909,6.67273,37.09091,6.69091,36.72727,6.69091,36.70909,6.6,36.69091,6.18182,36.69091,5.85455,36.78182,5.83636,37.05455,5.81818,37.29091,5.83636,38.2,5.87273,38.90909,5.89091,39.56364,5.89091,39.58182,5.8,39.56364,5.58182,39.36364,4.78182,39.14545,4.12727,39.03636,3.83636,39,3.70909,39.00909,3.67273,39.07273,3.63636,41.78182,3.6,44.45455,3.61818,44.5,3.61818,44.52727,3.58182,44.52727,3.4,44.49091,3.21818,44.45455,2.89091,44.38182,2.52727,44.30909,2.2,44.25455,2.05455,44.18182,1.90909,44.05455,1.78182,43.87273,1.67273,43.70909,1.63636,43.58182,1.61818,42.58182,1.6,41.61818,1.56364,41.63636,1.43636,41.85455,0.94545,41.92727,0.76364,42,0.6],[20.61818,0.6,"L",20.70909,0.6,20.98182,0.61818,21.21818,0.63636,21.36364,0.67273,21.52727,0.69091,21.78182,0.76364,21.89091,0.8,22,0.85455,22.10909,0.92727,22.2,1.05455,22.27273,1.21818,22.30909,1.36364,22.34545,1.8,22.38182,7.94545,22.36364,8.05455,22.22727,8.09545,21.89091,8.10909,21.45455,8.10909,21.43636,8.01818,21.41818,4.81818,21.38182,1.67273,21.27273,1.6,20.70909,1.56364,20.21818,1.56364,20.25455,1.49091,20.32727,1.36364,20.4,1.21818,20.47273,1.05455,20.58182,0.69091,20.61818,0.6],[28.70909,0.78182,"L",28.72727,0.69091,29.63636,0.69091,29.65455,0.78182,29.67273,1.25455,29.67273,1.63636,33.67273,1.63636,33.67273,1.27273,33.69091,0.99091,33.74545,0.87273,34.16364,0.83636,34.43182,0.85455,34.54545,0.90909,34.58182,1.29091,34.56364,1.65455,34.54545,2.8,34.56364,3.94545,34.58182,4.32727,34.58182,4.65455,34.45455,4.67273,31.56364,4.69091,29.47727,4.67273,28.74545,4.61818,28.69091,4.45455,28.70909,4.30909,28.74545,3.8,28.76364,2.6,28.74545,1.4,28.70909,0.92727,28.70909,0.78182],[29.72727,2.45455,"L",29.69091,2.52727,29.67273,3.29091,29.67273,4,33.67273,4,33.67273,2.47273,33.58182,2.45455,31.61818,2.43636,29.72727,2.45455],[2.47273,1.34545,"L",2.47273,0.87273,2.70909,0.87273,3,0.89091,6.83636,0.90909,10.67273,0.89091,11,0.87273,11.27273,0.87273,11.29091,1,11.30909,1.43636,11.29545,1.67727,11.25455,1.78182,10.96364,1.81818,10.67273,1.8,8.98182,1.78182,7.34545,1.78182,7.34545,5.23636,7.43636,5.25455,8.4,5.27273,9.32727,5.25455,9.83636,5.23636,10.29091,5.23636,10.29091,6.14545,10.16364,6.16364,9.96364,6.18182,9.83636,6.16364,9.03636,6.12727,6.78182,6.10909,4.58182,6.10909,4.56364,6.2,4.58182,6.36364,4.69091,6.65455,4.76364,6.83636,4.81818,7,4.87273,7.14545,4.94545,7.34545,5.01818,7.56364,5.09091,7.8,5.14545,7.98182,5.2,8.12727,5.25455,8.30909,5.29091,8.45455,5.34545,8.6,5.40455,8.66364,5.50909,8.67273,8.27273,8.65455,10.25909,8.67273,10.94545,8.72727,10.98182,9.14545,10.96818,9.41818,10.92727,9.54545,10.8,9.6,10.67273,9.58182,10.34545,9.54545,7.92727,9.52727,5.56364,9.52727,5.58182,9.65455,5.61818,9.83636,5.63636,9.98182,5.67273,10.14545,5.74545,10.54545,5.81818,10.87273,5.89091,11.16364,5.90909,11.29091,5.82273,11.33182,5.6,11.34545,5.25455,11.36364,5.07273,11.4,4.85455,11.41818,4.76364,11.41818,4.76364,11.2,4.74545,10.92727,4.70909,10.70909,4.69091,10.38182,4.67273,10.16364,4.6,9.65455,4.56364,9.56364,3.18182,9.52727,1.76364,9.54545,1.43636,9.58182,1.30909,9.58182,1.25455,9.45909,1.23636,9.12727,1.23636,8.69091,1.32727,8.67273,2.89091,8.65455,4.36364,8.65455,4.34545,8.56364,4.30909,8.41818,4.23636,8.16364,4.12727,7.8,4.01818,7.50909,3.98182,7.4,3.92727,7.25455,3.78182,6.89091,3.70909,6.72727,3.63636,6.54545,3.54545,6.36364,3.47273,6.23636,3.30909,5.90909,3.21818,5.74545,3.07273,5.49091,2.98182,5.32727,2.90909,5.2,2.81818,5.07273,2.70909,4.90909,2.61818,4.76364,2.52727,4.65455,2.38182,4.43636,2.30909,4.34545,2.25455,4.25455,2.03636,3.98182,1.94545,3.89091,1.72727,3.63636,1.27273,3.18182,0.76364,2.74545,0.65455,2.65455,0.54545,2.58182,0.45455,2.50909,0.4,2.43636,0.49091,2.36364,0.65455,2.29091,0.78182,2.21818,1.03636,2.03636,1.2,1.87273,1.29091,1.87273,1.38182,1.94545,2.2,2.76364,2.34545,2.94545,2.43636,3.03636,2.50909,3.12727,2.61818,3.25455,2.76364,3.43636,2.89091,3.56364,2.96364,3.65455,3.05455,3.8,3.38182,4.23636,3.47273,4.36364,3.8,4.85455,3.89091,5.01818,4,5.18182,4.07273,5.27273,6.32727,5.27273,6.34545,5.14545,6.36364,3.41818,6.36364,1.81818,6.27273,1.8,4.52727,1.78182,2.81818,1.8,2.61818,1.81818,2.47273,1.81818,2.47273,1.34545],[19.07273,2.81818,"L",19.56364,2.8,20.03636,2.8,20.03636,3.2,20.01818,3.65455,20,5.12727,20.01818,6.6,20.03636,7.05455,20.03636,7.45455,19.94545,7.47273,19.47273,7.49091,19.09091,7.49091,19.07273,7.4,19.05455,7.23636,19.07273,7.10909,19.09091,5.10909,19.07273,3.10909,19.05455,2.94545,19.07273,2.81818],[28.67273,5.69091,"L",28.89091,5.67273,29.10909,5.69091,30.56364,5.72727,31.81818,5.74545,33.07273,5.72727,34.41818,5.69091,34.56364,5.69091,34.63636,5.72727,34.67273,5.8,34.69091,6.18182,34.69091,6.47273,34.56364,6.49091,34.18182,6.50909,33.87273,6.49091,31.70909,6.47273,29.54545,6.49091,29.07273,6.50909,28.65455,6.50909,28.63636,6.41818,28.61818,6.01818,28.63182,5.78182,28.67273,5.69091],[28.61818,7.70909,"L",28.61818,7.34545,29.03636,7.34545,29.50909,7.36364,31.74545,7.38182,33.98182,7.36364,34.34545,7.34545,34.65455,7.34545,34.67273,7.43636,34.69091,7.81818,34.67273,8.04091,34.61818,8.12727,34.49091,8.12727,31.61818,8.10909,28.74545,8.12727,28.65455,8.10909,28.61818,7.70909],[38.6,7.72727,"L",39.45909,7.68636,42,7.67273,45.38182,7.67273,45.4,7.76364,45.4,8.01818,45.38182,8.65455,45.36364,9.18182,45.34545,9.38182,45.36364,9.58182,45.4,10.74545,45.4,10.87273,44.54091,10.92727,42,10.94545,38.61818,10.94545,38.6,10.83636,38.6,10.67273,38.63636,10.09091,38.65455,9.18182,38.63636,8.27273,38.61818,8.03636,38.6,7.81818,38.6,7.72727],[39.58182,8.45455,"L",39.56364,9.32727,39.56364,10.18182,44.43636,10.18182,44.45455,10.09091,44.47273,9.23636,44.47273,8.47273,44.38182,8.45455,41.94545,8.43636,39.58182,8.45455],[12.45455,8.81818,"L",12.65455,8.8,12.89091,8.81818,13.18182,8.85455,18.10909,8.87273,23.03636,8.85455,23.18182,8.81818,23.41818,8.8,23.56364,8.8,23.56364,9.67273,23.43636,9.69091,23.14545,9.69091,22.85455,9.67273,22.67273,9.65455,21.41818,9.63636,20.21818,9.63636,20.23636,9.70909,20.30909,9.85455,20.4,10.01818,20.47273,10.14545,20.56364,10.27273,20.65455,10.43636,20.74545,10.58182,20.96364,10.90909,21.05455,11.03636,21.14545,11.12727,21.2,11.21818,21.17273,11.26364,21.09091,11.29091,20.92727,11.32727,20.78182,11.38182,20.61818,11.43636,20.47273,11.49091,20.30909,11.56364,20.18182,11.61818,20.14545,11.6,20.10909,11.50909,20.05455,11.32727,20,11.18182,19.70909,10.52727,19.34545,9.8,19.27273,9.69091,18.53636,9.65,16.4,9.63636,13.50909,9.65455,12.92727,9.69091,12.69091,9.70909,12.54545,9.69545,12.47273,9.65455,12.43636,9.21818,12.45455,8.81818],[27.90909,9.05455,"L",28.12727,9.01818,28.38182,9.03636,31.72727,9.05455,35.07273,9.03636,35.23636,9.01818,35.32273,9.04091,35.36364,9.10909,35.38182,9.49091,35.38182,9.78182,35.29091,9.8,33.27273,9.81818,31.29091,9.83636,31.14545,9.83636,29.49091,9.81818,27.92727,9.81818,27.90909,9.72727,27.89091,9.36364,27.90909,9.05455],[16.10909,9.85455,"L",16.15,9.80455,16.2,9.8,16.45455,9.92727,16.61818,10.01818,16.76364,10.09091,16.89091,10.14545,17,10.21818,17.05455,10.29091,17,10.4,16.67273,10.89091,16.54545,11.07273,16.21818,11.50909,16.10909,11.6,16,11.6,15.87273,11.50909,15.69091,11.4,15.43636,11.27273,15.32727,11.2,15.30455,11.15,15.34545,11.07273,15.56364,10.78182,15.69091,10.6,15.8,10.43636,15.89091,10.27273,16.03636,10.01818,16.10909,9.85455],[31.21818,9.98182,"L",31.26364,9.94545,31.36364,9.94545,31.54545,9.98182,31.69091,10.01818,31.85455,10.07273,32,10.12727,32.05,10.16364,32.05455,10.23636,32,10.4,31.85455,10.76364,31.63636,11.25455,31.58182,11.33182,31.49091,11.38182,31.29091,11.38182,30.92727,11.23636,30.78182,11.16364,30.74545,11.12273,30.74545,11.07273,30.89091,10.81818,30.94545,10.69091,31.01818,10.52727,31.16364,10.12727,31.21818,9.98182]]}|
+{"type":"DOCHEAD","ticket":77673}||{"docType":"PCB","client":"c3405275a56088dd","uuid":"c3899c39ef831a78","updateTime":1795760109639,"version":"1795760109639","editVersion":"4.1.100","user":{}}|
+{"type":"META","ticket":34198,"id":"META"}||{"title":"PCB5","parent":"","source":"","board":"accd68ecbea59cfe","zIndex":null}|
+{"type":"PRIMITIVE","ticket":33728,"id":"[\"PRIMITIVE\",\"ALL\"]"}||{"display":true,"pick":false,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33729,"id":"[\"PRIMITIVE\",\"COMPONENT\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33730,"id":"[\"PRIMITIVE\",\"PROPERTY\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33731,"id":"[\"PRIMITIVE\",\"TRACK\"]"}||{"display":true,"pick":true,"transparency":0,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33732,"id":"[\"PRIMITIVE\",\"FPC_STIFFENER\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33733,"id":"[\"PRIMITIVE\",\"TESTPOINT\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33734,"id":"[\"PRIMITIVE\",\"PAD\"]"}||{"display":true,"pick":true,"transparency":0,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33735,"id":"[\"PRIMITIVE\",\"VIA\"]"}||{"display":true,"pick":true,"transparency":0,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33736,"id":"[\"PRIMITIVE\",\"SUTUREHOLE\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33737,"id":"[\"PRIMITIVE\",\"TEXT\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33738,"id":"[\"PRIMITIVE\",\"IMAGE\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33739,"id":"[\"PRIMITIVE\",\"PICTURE\"]"}||{"display":true,"pick":true,"transparency":0.5,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33740,"id":"[\"PRIMITIVE\",\"DIMENSION\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33741,"id":"[\"PRIMITIVE\",\"BOARDOUTLINE\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33742,"id":"[\"PRIMITIVE\",\"SLOTREGION\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33743,"id":"[\"PRIMITIVE\",\"COPPEROUTLINE\"]"}||{"display":true,"pick":true,"transparency":0.3,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33744,"id":"[\"PRIMITIVE\",\"COPPERFILLED\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33745,"id":"[\"PRIMITIVE\",\"FILLREGIEN\"]"}||{"display":true,"pick":true,"transparency":0.3,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33746,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\"]"}||{"display":true,"pick":true,"transparency":0,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33747,"id":"[\"PRIMITIVE\",\"LINE\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33748,"id":"[\"PRIMITIVE\",\"CONSTRAINT\"]"}||{"display":true,"pick":true,"transparency":0.5,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33749,"id":"[\"PRIMITIVE\",\"PADSPAIR\"]"}||{"display":true,"pick":false,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33750,"id":"[\"PRIMITIVE\",\"NETWORK\"]"}||{"display":true,"pick":false,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33751,"id":"[\"PRIMITIVE\",\"TEARDROP\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33752,"id":"[\"PRIMITIVE\",null]"}||{"display":true,"pick":false,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33753,"id":"[\"PRIMITIVE\",\"GROUP\"]"}||{"display":true,"pick":false,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33754,"id":"[\"PRIMITIVE\",\"LOCKED\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33755,"id":"[\"PRIMITIVE\",\"UNLOCKED\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33756,"id":"[\"PRIMITIVE\",\"SHELL\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33757,"id":"[\"PRIMITIVE\",\"BOSS\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33758,"id":"[\"PRIMITIVE\",\"CREASE\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33759,"id":"[\"PRIMITIVE\",\"SIDESHELLCUT\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33760,"id":"[\"PRIMITIVE\",\"TOPSHELLCUT\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33761,"id":"[\"PRIMITIVE\",\"TOPBOTTOMENTITY\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33762,"id":"[\"PRIMITIVE\",\"SIDEENTITY\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"PRIMITIVE","ticket":33763,"id":"[\"PRIMITIVE\",\"D3BODY\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
+{"type":"CANVAS","ticket":33764,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":5,"gridYSize":5,"snapXSize":5,"snapYSize":5,"altSnapXSize":1,"altSnapYSize":1,"gridType":"OUTLETS","multiGridType":"NONE","multiGridRatio":5,"highlightValue":0.5,"layerBrightness":"NORMAL"}|
+{"type":"LAYER","ticket":53840,"id":"[\"LAYER\",1]"}||{"layerId":1,"layerType":"TOP","layerName":"Top Layer","use":true,"show":true,"locked":false,"activeColor":"#ff0000","activateTransparency":1,"inactiveColor":"#7f0000","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53957,"id":"[\"LAYER\",2]"}||{"layerId":2,"layerType":"BOTTOM","layerName":"Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0000ff","activateTransparency":1,"inactiveColor":"#00007f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33767,"id":"[\"LAYER\",3]"}||{"layerId":3,"layerType":"TOP_SILK","layerName":"Top Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#ffcc00","activateTransparency":1,"inactiveColor":"#7f6600","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53958,"id":"[\"LAYER\",4]"}||{"layerId":4,"layerType":"BOT_SILK","layerName":"Bottom Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#66cc33","activateTransparency":1,"inactiveColor":"#336619","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33769,"id":"[\"LAYER\",5]"}||{"layerId":5,"layerType":"TOP_SOLDER_MASK","layerName":"Top Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800080","activateTransparency":0.7,"inactiveColor":"#400040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53959,"id":"[\"LAYER\",6]"}||{"layerId":6,"layerType":"BOT_SOLDER_MASK","layerName":"Bottom Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#aa00ff","activateTransparency":0.7,"inactiveColor":"#55007f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33771,"id":"[\"LAYER\",7]"}||{"layerId":7,"layerType":"TOP_PASTE_MASK","layerName":"Top Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#808080","activateTransparency":1,"inactiveColor":"#404040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53960,"id":"[\"LAYER\",8]"}||{"layerId":8,"layerType":"BOT_PASTE_MASK","layerName":"Bottom Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800000","activateTransparency":1,"inactiveColor":"#400000","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33773,"id":"[\"LAYER\",9]"}||{"layerId":9,"layerType":"TOP_ASSEMBLY","layerName":"Top Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#33cc99","activateTransparency":1,"inactiveColor":"#19664c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53961,"id":"[\"LAYER\",10]"}||{"layerId":10,"layerType":"BOT_ASSEMBLY","layerName":"Bottom Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#5555ff","activateTransparency":1,"inactiveColor":"#2a2a7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33775,"id":"[\"LAYER\",11]"}||{"layerId":11,"layerType":"OUTLINE","layerName":"Board Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#ff00ff","activateTransparency":1,"inactiveColor":"#7f007f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53830,"id":"[\"LAYER\",12]"}||{"layerId":12,"layerType":"MULTI","layerName":"Multi-Layer","use":true,"show":true,"locked":false,"activeColor":"#c0c0c0","activateTransparency":1,"inactiveColor":"#606060","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33777,"id":"[\"LAYER\",13]"}||{"layerId":13,"layerType":"DOCUMENT","layerName":"Document Layer","use":true,"show":true,"locked":false,"activeColor":"#ffffff","activateTransparency":1,"inactiveColor":"#7f7f7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33778,"id":"[\"LAYER\",14]"}||{"layerId":14,"layerType":"MECHANICAL","layerName":"Mechanical Layer","use":true,"show":true,"locked":false,"activeColor":"#f022f0","activateTransparency":1,"inactiveColor":"#781178","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33779,"id":"[\"LAYER\",15]"}||{"layerId":15,"layerType":"SIGNAL","layerName":"Inner1","use":false,"show":false,"locked":false,"activeColor":"#999966","activateTransparency":1,"inactiveColor":"#4c4c33","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33780,"id":"[\"LAYER\",16]"}||{"layerId":16,"layerType":"SIGNAL","layerName":"Inner2","use":false,"show":false,"locked":false,"activeColor":"#008000","activateTransparency":1,"inactiveColor":"#004000","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33781,"id":"[\"LAYER\",17]"}||{"layerId":17,"layerType":"SIGNAL","layerName":"Inner3","use":false,"show":false,"locked":false,"activeColor":"#00ff00","activateTransparency":1,"inactiveColor":"#007f00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33782,"id":"[\"LAYER\",18]"}||{"layerId":18,"layerType":"SIGNAL","layerName":"Inner4","use":false,"show":false,"locked":false,"activeColor":"#bc8e00","activateTransparency":1,"inactiveColor":"#5e4700","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33783,"id":"[\"LAYER\",19]"}||{"layerId":19,"layerType":"SIGNAL","layerName":"Inner5","use":false,"show":false,"locked":false,"activeColor":"#70dbfa","activateTransparency":1,"inactiveColor":"#386d7d","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33784,"id":"[\"LAYER\",20]"}||{"layerId":20,"layerType":"SIGNAL","layerName":"Inner6","use":false,"show":false,"locked":false,"activeColor":"#00cc66","activateTransparency":1,"inactiveColor":"#006633","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33785,"id":"[\"LAYER\",21]"}||{"layerId":21,"layerType":"SIGNAL","layerName":"Inner7","use":false,"show":false,"locked":false,"activeColor":"#9966ff","activateTransparency":1,"inactiveColor":"#4c337f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33786,"id":"[\"LAYER\",22]"}||{"layerId":22,"layerType":"SIGNAL","layerName":"Inner8","use":false,"show":false,"locked":false,"activeColor":"#800080","activateTransparency":1,"inactiveColor":"#400040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33787,"id":"[\"LAYER\",23]"}||{"layerId":23,"layerType":"SIGNAL","layerName":"Inner9","use":false,"show":false,"locked":false,"activeColor":"#008080","activateTransparency":1,"inactiveColor":"#004040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33788,"id":"[\"LAYER\",24]"}||{"layerId":24,"layerType":"SIGNAL","layerName":"Inner10","use":false,"show":false,"locked":false,"activeColor":"#15935f","activateTransparency":1,"inactiveColor":"#a.492f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33789,"id":"[\"LAYER\",25]"}||{"layerId":25,"layerType":"SIGNAL","layerName":"Inner11","use":false,"show":false,"locked":false,"activeColor":"#000080","activateTransparency":1,"inactiveColor":"#000040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33790,"id":"[\"LAYER\",26]"}||{"layerId":26,"layerType":"SIGNAL","layerName":"Inner12","use":false,"show":false,"locked":false,"activeColor":"#00b400","activateTransparency":1,"inactiveColor":"#005a00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33791,"id":"[\"LAYER\",27]"}||{"layerId":27,"layerType":"SIGNAL","layerName":"Inner13","use":false,"show":false,"locked":false,"activeColor":"#2e4756","activateTransparency":1,"inactiveColor":"#17232b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33792,"id":"[\"LAYER\",28]"}||{"layerId":28,"layerType":"SIGNAL","layerName":"Inner14","use":false,"show":false,"locked":false,"activeColor":"#99842f","activateTransparency":1,"inactiveColor":"#4c4217","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33793,"id":"[\"LAYER\",29]"}||{"layerId":29,"layerType":"SIGNAL","layerName":"Inner15","use":false,"show":false,"locked":false,"activeColor":"#ffffaa","activateTransparency":1,"inactiveColor":"#7f7f55","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33794,"id":"[\"LAYER\",30]"}||{"layerId":30,"layerType":"SIGNAL","layerName":"Inner16","use":false,"show":false,"locked":false,"activeColor":"#99842f","activateTransparency":1,"inactiveColor":"#4c4217","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33795,"id":"[\"LAYER\",31]"}||{"layerId":31,"layerType":"SIGNAL","layerName":"Inner17","use":false,"show":false,"locked":false,"activeColor":"#2e4756","activateTransparency":1,"inactiveColor":"#17232b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33796,"id":"[\"LAYER\",32]"}||{"layerId":32,"layerType":"SIGNAL","layerName":"Inner18","use":false,"show":false,"locked":false,"activeColor":"#3535ff","activateTransparency":1,"inactiveColor":"#1a1a7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33797,"id":"[\"LAYER\",33]"}||{"layerId":33,"layerType":"SIGNAL","layerName":"Inner19","use":false,"show":false,"locked":false,"activeColor":"#8000bc","activateTransparency":1,"inactiveColor":"#40005e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33798,"id":"[\"LAYER\",34]"}||{"layerId":34,"layerType":"SIGNAL","layerName":"Inner20","use":false,"show":false,"locked":false,"activeColor":"#43ae5f","activateTransparency":1,"inactiveColor":"#21572f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33799,"id":"[\"LAYER\",35]"}||{"layerId":35,"layerType":"SIGNAL","layerName":"Inner21","use":false,"show":false,"locked":false,"activeColor":"#c3ecce","activateTransparency":1,"inactiveColor":"#617667","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33800,"id":"[\"LAYER\",36]"}||{"layerId":36,"layerType":"SIGNAL","layerName":"Inner22","use":false,"show":false,"locked":false,"activeColor":"#728978","activateTransparency":1,"inactiveColor":"#39443c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33801,"id":"[\"LAYER\",37]"}||{"layerId":37,"layerType":"SIGNAL","layerName":"Inner23","use":false,"show":false,"locked":false,"activeColor":"#39503f","activateTransparency":1,"inactiveColor":"#1c281f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33802,"id":"[\"LAYER\",38]"}||{"layerId":38,"layerType":"SIGNAL","layerName":"Inner24","use":false,"show":false,"locked":false,"activeColor":"#0c715d","activateTransparency":1,"inactiveColor":"#06382e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33803,"id":"[\"LAYER\",39]"}||{"layerId":39,"layerType":"SIGNAL","layerName":"Inner25","use":false,"show":false,"locked":false,"activeColor":"#5a8a80","activateTransparency":1,"inactiveColor":"#2d4540","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33804,"id":"[\"LAYER\",40]"}||{"layerId":40,"layerType":"SIGNAL","layerName":"Inner26","use":false,"show":false,"locked":false,"activeColor":"#2b937e","activateTransparency":1,"inactiveColor":"#15493f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33805,"id":"[\"LAYER\",41]"}||{"layerId":41,"layerType":"SIGNAL","layerName":"Inner27","use":false,"show":false,"locked":false,"activeColor":"#23999d","activateTransparency":1,"inactiveColor":"#114c4e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33806,"id":"[\"LAYER\",42]"}||{"layerId":42,"layerType":"SIGNAL","layerName":"Inner28","use":false,"show":false,"locked":false,"activeColor":"#45b4e3","activateTransparency":1,"inactiveColor":"#225a71","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33807,"id":"[\"LAYER\",43]"}||{"layerId":43,"layerType":"SIGNAL","layerName":"Inner29","use":false,"show":false,"locked":false,"activeColor":"#215da1","activateTransparency":1,"inactiveColor":"#102e50","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33808,"id":"[\"LAYER\",44]"}||{"layerId":44,"layerType":"SIGNAL","layerName":"Inner30","use":false,"show":false,"locked":false,"activeColor":"#4564d7","activateTransparency":1,"inactiveColor":"#22326b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33809,"id":"[\"LAYER\",45]"}||{"layerId":45,"layerType":"SIGNAL","layerName":"Inner31","use":false,"show":false,"locked":false,"activeColor":"#6969e9","activateTransparency":1,"inactiveColor":"#343474","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33810,"id":"[\"LAYER\",46]"}||{"layerId":46,"layerType":"SIGNAL","layerName":"Inner32","use":false,"show":false,"locked":false,"activeColor":"#9069e9","activateTransparency":1,"inactiveColor":"#483474","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53829,"id":"[\"LAYER\",47]"}||{"layerId":47,"layerType":"HOLE","layerName":"Hole Layer","use":true,"show":true,"locked":false,"activeColor":"#222222","activateTransparency":1,"inactiveColor":"#111111","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33812,"id":"[\"LAYER\",48]"}||{"layerId":48,"layerType":"COMPONENT_SHAPE","layerName":"Component Shape Layer","use":true,"show":true,"locked":false,"activeColor":"#00cccc","activateTransparency":1,"inactiveColor":"#006666","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33813,"id":"[\"LAYER\",49]"}||{"layerId":49,"layerType":"COMPONENT_MARKING","layerName":"Component Marking Layer","use":true,"show":true,"locked":false,"activeColor":"#66ffcc","activateTransparency":1,"inactiveColor":"#337f66","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33814,"id":"[\"LAYER\",50]"}||{"layerId":50,"layerType":"PIN_SOLDERING","layerName":"Pin Soldering Layer","use":true,"show":true,"locked":false,"activeColor":"#cc9999","activateTransparency":1,"inactiveColor":"#664c4c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33815,"id":"[\"LAYER\",51]"}||{"layerId":51,"layerType":"PIN_FLOATING","layerName":"Pin Floating Layer","use":true,"show":true,"locked":false,"activeColor":"#ff99ff","activateTransparency":1,"inactiveColor":"#7f4c7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33816,"id":"[\"LAYER\",52]"}||{"layerId":52,"layerType":"COMPONENT_MODEL","layerName":"Component Model Layer","use":false,"show":false,"locked":false,"activeColor":"#ffffff","activateTransparency":1,"inactiveColor":"#7f7f7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33817,"id":"[\"LAYER\",53]"}||{"layerId":53,"layerType":"3D_SHELL_OUTLINE","layerName":"3D Shell Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#66ff99","activateTransparency":1,"inactiveColor":"#337f4c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33818,"id":"[\"LAYER\",54]"}||{"layerId":54,"layerType":"3D_SHELL_TOP","layerName":"3D Top Layer","use":true,"show":true,"locked":false,"activeColor":"#ffccff","activateTransparency":1,"inactiveColor":"#7f667f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33819,"id":"[\"LAYER\",55]"}||{"layerId":55,"layerType":"3D_SHELL_BOTTOM","layerName":"3D Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0066cc","activateTransparency":1,"inactiveColor":"#003366","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33820,"id":"[\"LAYER\",56]"}||{"layerId":56,"layerType":"DRILL_DRAWING","layerName":"Drill Drawing Layer","use":true,"show":true,"locked":false,"activeColor":"#008080","activateTransparency":1,"inactiveColor":"#004040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33821,"id":"[\"LAYER\",57]"}||{"layerId":57,"layerType":"OTHER","layerName":"Ratline Layer","use":true,"show":true,"locked":true,"activeColor":"#6464ff","activateTransparency":1,"inactiveColor":"#32327f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33822,"id":"[\"LAYER\",58]"}||{"layerId":58,"layerType":"TOP_STIFFENER","layerName":"Top Stiffener Layer","use":false,"show":false,"locked":false,"activeColor":"#eee666","activateTransparency":1,"inactiveColor":"#777333","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33823,"id":"[\"LAYER\",59]"}||{"layerId":59,"layerType":"BOTTOM_STIFFENER","layerName":"Bottom Stiffener Layer","use":false,"show":false,"locked":false,"activeColor":"#ccff00","activateTransparency":1,"inactiveColor":"#667f00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33824,"id":"[\"LAYER\",361]"}||{"layerId":361,"layerType":"SUBSTRATE","layerName":"Dielectric1","use":false,"show":false,"locked":false,"activeColor":"#000000","activateTransparency":1,"inactiveColor":"#000000","inactiveTransparency":0.5}|
+{"type":"LAYER_PHYS","ticket":33825,"id":"[\"LAYER_PHYS\",3]"}||{"material":null,"thickness":0,"permittivity":null,"lossTangent":null,"isKeepIsland":true,"zIndex":1}|
+{"type":"LAYER_PHYS","ticket":33826,"id":"[\"LAYER_PHYS\",7]"}||{"material":null,"thickness":0,"permittivity":null,"lossTangent":null,"isKeepIsland":true,"zIndex":2}|
+{"type":"LAYER_PHYS","ticket":33827,"id":"[\"LAYER_PHYS\",5]"}||{"material":"","thickness":0.394,"permittivity":3.3,"lossTangent":0.02,"isKeepIsland":true,"zIndex":3}|
+{"type":"LAYER_PHYS","ticket":33828,"id":"[\"LAYER_PHYS\",1]"}||{"material":null,"thickness":1.379,"permittivity":null,"lossTangent":null,"isKeepIsland":true,"zIndex":1000}|
+{"type":"LAYER_PHYS","ticket":33829,"id":"[\"LAYER_PHYS\",361]"}||{"material":"FR4","thickness":59.449,"permittivity":4.5,"lossTangent":0,"isKeepIsland":true,"zIndex":1001}|
+{"type":"LAYER_PHYS","ticket":33830,"id":"[\"LAYER_PHYS\",2]"}||{"material":null,"thickness":1.378,"permittivity":null,"lossTangent":null,"isKeepIsland":true,"zIndex":9000}|
+{"type":"LAYER_PHYS","ticket":33831,"id":"[\"LAYER_PHYS\",6]"}||{"material":"","thickness":0.394,"permittivity":3.3,"lossTangent":0.02,"isKeepIsland":true,"zIndex":10000}|
+{"type":"LAYER_PHYS","ticket":33832,"id":"[\"LAYER_PHYS\",8]"}||{"material":null,"thickness":0,"permittivity":null,"lossTangent":null,"isKeepIsland":true,"zIndex":10001}|
+{"type":"LAYER_PHYS","ticket":33833,"id":"[\"LAYER_PHYS\",4]"}||{"material":null,"thickness":0,"permittivity":null,"lossTangent":null,"isKeepIsland":true,"zIndex":10002}|
+{"type":"ACTIVE_LAYER","ticket":56291,"id":"ACTIVE_LAYER"}||{"layerId":1}|
+{"type":"RULE_TEMPLATE","ticket":33835,"id":"RULE_TEMPLATE"}||{"name":"JLCPCB Capability(Two Layers Board)"}|
+{"type":"RULE","ticket":33836,"id":"[\"RULE\",\"SAFE\",\"copperThickness1oz\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[4.0157],[5.9843,5.9843],[5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[10,10,10,10,10,10,10,10],[11.811,6,6,6,6,6,6,10,6],[6,6,6,6,6,6,6,10,11.811,6],[6,6,6,6,6,6,6,10,6,6,6],[11.8,11.8,11.8,11.8,11.8,11.8,11.8,10,11.8,11.8,11.8],[6.929,6.929,6.929,6.929,6.929,6.929,6.929,10,6.929,6.929,6.929,6.929]],"columnNames":[]}]}}|
+{"type":"RULE","ticket":33837,"id":"[\"RULE\",\"SAFE\",\"copperThickness2oz\"]"}||{"ruleState":"NORMAL","ruleContext":{"unit":"mm","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[7.9921],[5.9843,5.9843],[5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[10,10,10,10,10,10,10,10],[11.811,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,10,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,10,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,10,5.9843,5.9843,5.9843],[11.811,11.811,11.811,11.811,11.811,11.811,11.811,10,11.811,11.811,11.811],[6.929,6.929,6.929,6.929,6.929,6.929,6.929,10,6.929,6.929,6.929,6.929]],"columnNames":[]}]}}|
+{"type":"RULE","ticket":33838,"id":"[\"RULE\",\"OTHER\",\"otherClearance\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","deviceClearance":0,"thru2SmdClearance":0,"holeClearance":11.811}}|
+{"type":"RULE","ticket":33839,"id":"[\"RULE\",\"CREEPAGE\",\"creepage\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","creepageDistance":0,"ignoreLayer":true}}|
+{"type":"RULE","ticket":33840,"id":"[\"RULE\",\"TRACK\",\"copperThickness1oz\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","track":{"isOpen":true,"content":[{"layerId":1,"stroMin":5,"stroDef":10,"stroMax":100}]}}}|
+{"type":"RULE","ticket":33841,"id":"[\"RULE\",\"TRACK\",\"copperThickness2oz\"]"}||{"ruleState":"NORMAL","ruleContext":{"unit":"mm","track":{"isOpen":true,"content":[{"layerId":1,"stroMin":7.9921,"stroDef":10,"stroMax":100}]}}}|
+{"type":"RULE","ticket":33842,"id":"[\"RULE\",\"NET_LENGTH\",\"netLength\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","netLenMin":0,"netLenMax":0}}|
+{"type":"RULE","ticket":33843,"id":"[\"RULE\",\"NET_LENGTH_TOLERANCE\",\"netLengthTolerance\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","netLengthTolerance":1000}}|
+{"type":"RULE","ticket":33844,"id":"[\"RULE\",\"DIFFER_ENTAIL\",\"differentialPair\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","stroWidth":{"isOpen":true,"content":[{"layerId":1,"stroMin":5,"stroMax":100,"stroDef":10}]},"spacing":{"isOpen":true,"content":[{"layerId":1,"spacMin":6,"spacDef":6}]},"differPairLenTolerMax":10,"toleranceUnit":"mm"}}|
+{"type":"RULE","ticket":33845,"id":"[\"RULE\",\"BLIND\",\"blindVia\"]"}||{"ruleState":"DEFAULT","ruleContext":{"blinds":{"content":[]}}}|
+{"type":"RULE","ticket":33846,"id":"[\"RULE\",\"RADIUS\",\"viaSize\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","minRadius":9.8425,"defRadius":12.0079,"maxRadius":196.8504,"minInner":5.9055,"defInner":6.0039,"maxInner":124.0157}}|
+{"type":"RULE","ticket":33847,"id":"[\"RULE\",\"PLANE\",\"innerPlane\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","mulPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoSpac":10,"spoWidth":10,"spoAng":90}]}}}|
+{"type":"RULE","ticket":33848,"id":"[\"RULE\",\"COPPER\",\"copperRegion\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","sglPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoSpac":10,"spoWidth":10,"spoAng":90}]},"mulPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoSpac":10,"spoWidth":10,"spoAng":90}]},"track":{"isOpen":true,"content":[{"layerId":1,"connType":"DIRECT"}]}}}|
+{"type":"RULE","ticket":33849,"id":"[\"RULE\",\"PASTE\",\"pasteMaskExpansion\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","padTopExpan":0,"padBotExpan":0,"testPointTopExpan":-1000,"testPointBotExpan":-1000}}|
+{"type":"RULE","ticket":33850,"id":"[\"RULE\",\"SOLDER\",\"solderMaskExpansion\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","padTopExpan":2,"padBotExpan":2,"viaTopExpan":-1000,"viaBotExpan":-1000,"testPointTopExpan":2,"testPointBotExpan":2}}|
+{"type":"RULE","ticket":33851,"id":"[\"RULE\",\"AUTO_ROUTER\",\"Common\"]"}||{"ruleState":"DEFAULT","ruleContext":{"routingCorner":"L45","isKeep":1,"viaQuantity":"LESS","routingEffectPriority":"COMPLETION_FIRST","layers":[1,2,12],"ignoreNets":[]}}|
+{"type":"PRIMITIVE","ticket":33855,"id":"[\"PRIMITIVE\",\"COMPONENTSILK\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":33864,"id":"[\"PRIMITIVE\",\"RATLINE\"]"}||{"display":false,"pick":false}|
+{"type":"PRIMITIVE","ticket":33875,"id":"[\"PRIMITIVE\",\"PLANE\"]"}||{"display":true,"pick":true,"transparency":0.35}|
+{"type":"PRIMITIVE","ticket":33878,"id":"[\"PRIMITIVE\",\"PARTITION\"]"}||{"display":false,"pick":false,"transparency":1}|
+{"type":"SILK_OPTS","ticket":33891,"id":"[\"SILK_OPTS\",3]"}||{"defaultColor":"#000000","baseColor":"#FFFFFF"}|
+{"type":"SILK_OPTS","ticket":33892,"id":"[\"SILK_OPTS\",4]"}||{"defaultColor":"#000000","baseColor":"#FFFFFF"}|
+{"type":"D3_ATTRIBUTE","ticket":33893,"id":"D3_ATTRIBUTE"}||{"materials":"substrate_yellow","silkTechnology":"standardSilk","backgroundColor":"#000000","boardColor":"blue","sprayColor":"gold","layerExpose":0,"substrateHeight":0}|
+{"type":"PREFERENCE","ticket":33894,"id":"PREFERENCE"}||{"startTrackWidthFollowLast":false,"lastTrackWidth":10,"startViaSizeFollowLast":false,"lastViaInnerDiameter":12.0078,"lastViaDiameter":24.0158,"snap":true,"routingMode":"SURROUND","routingCorner":"L45","removeLoop":true,"rotatingObject":false,"trackFollow":false,"stretchTrackMinCorner":1,"realTimeUpdateUnusedLayers":false,"unusedPadRange":"VIA","pushVia":"OPTIMIZA_OPEN","pathOptimization4BePushed":"SINGLE","currentPathOptimization4BePushed":"OPTIMIZA_WEAK","removeCircuitsContainingVias":true,"removeAntenna":true}|
+{"type":"PANELIZE","ticket":33895,"id":"PANELIZE"}||{"on":false,"row":1,"column":1,"rowSpacing":0,"columnSpacing":0,"onlyOutline":true,"horizontalStamp":{"on":false,"stampHoleGroupQuantity":1,"stampHoleDiameter":21.6535,"stampHoleQuantityPerGroup":8,"stampHoleSpacing":33.4646,"center_percent":null},"verticalStamp":{"on":false,"stampHoleGroupQuantity":1,"stampHoleDiameter":21.6535,"stampHoleQuantityPerGroup":8,"stampHoleSpacing":33.4646,"center_percent":null},"horizontalSize":{"direction":0,"on":false,"sideHeight":236.2205,"positionHoleDiameter":78.7402,"markDiameter":39.3701,"markExpansion":19.685,"borderRadius":39.3701},"verticalSize":{"direction":1,"on":true,"sideHeight":236.2205,"positionHoleDiameter":78.7402,"markDiameter":39.3701,"markExpansion":19.685,"borderRadius":39.3701},"mirrorBoard":false,"mirrorEvenRow":false,"mirrorEvenCol":false,"evenRowRotation":0,"evenColRotation":0,"showVCutIndicator":true,"vCutLayer":13,"markPosition":null,"positionHolePosition":null,"panelizeVersion":"1.1"}|
+{"type":"PRIMITIVE","ticket":33896,"id":"[\"PRIMITIVE\",\"PADMETALLICDRILLING\"]"}||{"display":false,"pick":false,"transparency":0}|
+{"type":"PRIMITIVE","ticket":33897,"id":"[\"PRIMITIVE\",\"PADNONMETALLICDRILLING\"]"}||{"display":false,"pick":false,"transparency":0}|
+{"type":"PRIMITIVE","ticket":33944,"id":"[\"PRIMITIVE\",\"ALL\",0]"}||{"display":true,"color":null}|
+{"type":"PRIMITIVE","ticket":33945,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00"}|
+{"type":"PRIMITIVE","ticket":33946,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF"}|
+{"type":"PRIMITIVE","ticket":33947,"id":"[\"PRIMITIVE\",\"BOARDSHAPE\",0]"}||{"color":"#6D6A69"}|
+{"type":"PRIMITIVE","ticket":33948,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0"}|
+{"type":"PRIMITIVE","ticket":33953,"id":"[\"PRIMITIVE\",\"CURSOR\"]"}||{"display":true,"color":"#00ffff"}|
+{"type":"PRIMITIVE","ticket":33954,"id":"[\"PRIMITIVE\",\"BACKGROUND\"]"}||{"display":true,"color":"#000000"}|
+{"type":"PRIMITIVE","ticket":33955,"id":"[\"PRIMITIVE\",\"GRID\"]"}||{"display":true,"color":"#ffffff"}|
+{"type":"PRIMITIVE","ticket":33956,"id":"[\"PRIMITIVE\",\"BOLDGRID\"]"}||{"display":true,"color":"#ffffff"}|
+{"type":"PRIMITIVE","ticket":33957,"id":"[\"PRIMITIVE\",\"COORDINATEAXIS\"]"}||{"display":true,"color":"#ffffff"}|
+{"type":"PRIMITIVE","ticket":33958,"id":"[\"PRIMITIVE\",\"SELECTBOX\"]"}||{"display":true,"color":"#00ffff"}|
+{"type":"NET","ticket":51888,"id":"[\"NET\",\"GND\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"NET","ticket":53779,"id":"[\"NET\",\"CHASSIS VCC\"]"}|||
+{"type":"NET","ticket":53784,"id":"[\"NET\",\"\"]"}|||
+{"type":"STRING","ticket":56239,"id":"eb8ffa73960054af"}||{"partitionId":"","groupId":0,"layerId":3,"x":-1430,"y":490,"text":"CAN1","fontFamily":"default","fontSize":39.3701,"strokeWidth":3.937,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":"#ffffff"}|
+{"type":"STRING","ticket":53200,"id":"a39e197efd45846b"}||{"partitionId":"","groupId":0,"layerId":3,"x":-1690,"y":1105,"text":"CAN1 OUT","fontFamily":"default","fontSize":39.3701,"strokeWidth":3.937,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":45,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":"#ffffff"}|
+{"type":"STRING","ticket":53344,"id":"381949796ab6d464"}|||
+{"type":"STRING","ticket":56240,"id":"18e95ad16669876d"}||{"partitionId":"","groupId":0,"layerId":3,"x":-140,"y":1485,"text":"CAN1","fontFamily":"default","fontSize":39.3701,"strokeWidth":3.937,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":"#ffffff"}|
+{"type":"STRING","ticket":53158,"id":"77a783b9e7c41566"}||{"partitionId":"","groupId":0,"layerId":3,"x":-2475,"y":1435,"text":"左前信号","fontFamily":"黑体","fontSize":120,"strokeWidth":7.9921,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":"#ffffff"}|
+{"type":"COMPONENT","ticket":51987,"id":"c1c881991e839bd9"}|||
+{"type":"PAD_NET","ticket":51988,"id":"[\"PAD_NET\",\"c1c881991e839bd9\",\"1\",\"e36\"]"}|||
+{"type":"PAD_NET","ticket":51989,"id":"[\"PAD_NET\",\"c1c881991e839bd9\",\"2\",\"e37\"]"}|||
+{"type":"PAD_NET","ticket":51990,"id":"[\"PAD_NET\",\"c1c881991e839bd9\",\"3\",\"e38\"]"}|||
+{"type":"PAD_NET","ticket":51991,"id":"[\"PAD_NET\",\"c1c881991e839bd9\",\"4\",\"e39\"]"}|||
+{"type":"ATTR","ticket":51992,"id":"c1c881991e839bd9ffe1"}|||
+{"type":"ATTR","ticket":51993,"id":"c1c881991e839bd9ffe2"}|||
+{"type":"ATTR","ticket":51994,"id":"c1c881991e839bd9ffee0"}|||
+{"type":"ATTR","ticket":51995,"id":"c1c881991e839bd9ffe0"}|||
+{"type":"COMPONENT","ticket":52514,"id":"d1a1d40d5d699753"}|||
+{"type":"PAD_NET","ticket":52515,"id":"[\"PAD_NET\",\"d1a1d40d5d699753\",\"1\",\"e7\"]"}|||
+{"type":"PAD_NET","ticket":52516,"id":"[\"PAD_NET\",\"d1a1d40d5d699753\",\"2\",\"e8\"]"}|||
+{"type":"ATTR","ticket":52517,"id":"d1a1d40d5d699753fbe9"}|||
+{"type":"ATTR","ticket":52518,"id":"d1a1d40d5d699753fbe10"}|||
+{"type":"ATTR","ticket":52519,"id":"d1a1d40d5d699753fbe0"}|||
+{"type":"ATTR","ticket":52520,"id":"d1a1d40d5d699753ef20025"}|||
+{"type":"COMPONENT","ticket":51998,"id":"d6471426ddca7e7f"}|||
+{"type":"PAD_NET","ticket":51999,"id":"[\"PAD_NET\",\"d6471426ddca7e7f\",\"1\",\"e36\"]"}|||
+{"type":"PAD_NET","ticket":52000,"id":"[\"PAD_NET\",\"d6471426ddca7e7f\",\"2\",\"e37\"]"}|||
+{"type":"PAD_NET","ticket":52001,"id":"[\"PAD_NET\",\"d6471426ddca7e7f\",\"3\",\"e38\"]"}|||
+{"type":"PAD_NET","ticket":52002,"id":"[\"PAD_NET\",\"d6471426ddca7e7f\",\"4\",\"e39\"]"}|||
+{"type":"ATTR","ticket":52003,"id":"d6471426ddca7e7fdfe1"}|||
+{"type":"ATTR","ticket":52004,"id":"d6471426ddca7e7fdfe2"}|||
+{"type":"ATTR","ticket":52005,"id":"d6471426ddca7e7fdfee0"}|||
+{"type":"ATTR","ticket":52006,"id":"d6471426ddca7e7fdfe0"}|||
+{"type":"COMPONENT","ticket":51976,"id":"a6b3b6eecffd0501"}|||
+{"type":"PAD_NET","ticket":51977,"id":"[\"PAD_NET\",\"a6b3b6eecffd0501\",\"4\",\"e33\"]"}|||
+{"type":"PAD_NET","ticket":51978,"id":"[\"PAD_NET\",\"a6b3b6eecffd0501\",\"3\",\"e34\"]"}|||
+{"type":"PAD_NET","ticket":51979,"id":"[\"PAD_NET\",\"a6b3b6eecffd0501\",\"2\",\"e35\"]"}|||
+{"type":"PAD_NET","ticket":51980,"id":"[\"PAD_NET\",\"a6b3b6eecffd0501\",\"1\",\"e36\"]"}|||
+{"type":"ATTR","ticket":51981,"id":"a6b3b6eecffd0501e37"}|||
+{"type":"ATTR","ticket":51982,"id":"a6b3b6eecffd0501e38"}|||
+{"type":"ATTR","ticket":51983,"id":"a6b3b6eecffd0501e0"}|||
+{"type":"ATTR","ticket":51984,"id":"a6b3b6eecffd0501f22"}|||
+{"type":"POLY","ticket":53122,"id":"5a08183f6cde8373"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-3544.7638,1535.856,"L",-3544.7638,866.4251,"ARC",89.9829,-3426.6889,748.3149],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53123,"id":"cf5c7526bff6ffa6"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-3426.6889,748.3149,"L",-3268.8188,748.2677],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53124,"id":"5ee568e97fdd32dc"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-3039.8033,1653.7795,"L",-3426.5966,1653.9662,"ARC",90.0277,-3544.7638,1535.856],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53125,"id":"a7ce9b919bc826c4"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-2956.2992,1619.2126,"ARC",45.023,-3039.8033,1653.7795],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53126,"id":"5742317c1cf05d01"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-2862.4015,1525.3149,"L",-2956.2992,1619.2126],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53127,"id":"0868720038188a77"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-2768.5432,1619.2126,"L",-2862.4015,1525.3149],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53128,"id":"017d96400c756cdf"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-3268.7279,748.2677,"L",-2245.2211,748.2677],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53129,"id":"abd88f4cfc37d826"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-2685.0001,1653.7795,"ARC",44.9685,-2768.5432,1619.2126],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53130,"id":"e6b185c0487feaac"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1654.6455,1653.7795,"L",-2685.0001,1653.7795],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53131,"id":"b01a33cc7f3ec191"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-2245.1967,748.2677,"L",-1890.866,748.2677],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53132,"id":"2ec81f52494758d9"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1772.7558,630.1575,"ARC",90.0882,-1890.866,748.2677],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53141,"id":"f550f42db6be0adf"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1772.7558,630.1575,"L",-1772.7558,118.3465],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53133,"id":"ec8ab050e07ca88c"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1772.7558,118.3465,"ARC",89.9584,-1654.6455,0.2362],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53134,"id":"fec1ac525caa9199"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1654.6455,2684.1734,"L",-1654.6455,1653.7795],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53135,"id":"d41f1eacfe638130"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1654.0467,3415.9754,"L",-1654.6455,3039.0733],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53136,"id":"6acd382491bfc492"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1654.6455,3038.9763,"ARC",44.9269,-1620.0393,2955.4725],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53137,"id":"e7ab950901f4bed5"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1620.0393,2767.6771,"ARC",44.9269,-1654.6455,2684.1734],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53138,"id":"5e61de9ed89fd2dc"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1620.0393,2955.4725,"L",-1526.1416,2861.5748],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53139,"id":"32be8e790d05e228"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1526.1416,2861.5748,"L",-1620.0393,2767.6771],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53140,"id":"49aaf306ac776097"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1654.6455,0.2362,"L",-1103.4408,0.2362],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53142,"id":"8116c961b0410fc9"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-866.311,3533.8979,"L",-1535.9366,3533.8979,"ARC",89.909,-1654.0467,3415.9754],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53143,"id":"c4520c47fe0ea2c5"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1103.4645,0.2362,"ARC",90.023,-985.3542,118.3465],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53144,"id":"79849df9e46b9687"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-985.3542,118.3465,"L",-985.3542,866.378],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53145,"id":"669a610c19f00f90"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-867.244,984.4882,"ARC",90.0236,-985.3542,866.378],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53146,"id":"96f6f2d08a543947"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-749.1337,1890,"L",-748.2008,3415.7155,"ARC",90.035,-866.311,3533.8979],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53147,"id":"bae907d2d9e24af0"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-749.1337,1890,"ARC",89.9583,-631.0235,1771.8897],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53148,"id":"99dfad9aee8f03f4"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-867.244,984.4882,"L",-119.2125,984.4882],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53149,"id":"fcb0c3edb059f8ad"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-119.2125,1771.8897,"L",-631.0235,1771.8897],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53150,"id":"1fb742e63bf4113d"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-119.2125,984.4882,"ARC",90.0231,-1.1022,1102.5985],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53151,"id":"3d256defa39a6e0b"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1.1022,1653.7795,"ARC",90.0883,-119.2125,1771.8897],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":53152,"id":"383945fd97dd4a39"}||{"partitionId":"","groupId":0,"netName":"","layerId":11,"width":3.937,"path":[-1.1022,1653.8704,"L",-1.1022,1105],"locked":false,"zIndex":-1,"polyType":"NORMAL"}|
+{"type":"POUR","ticket":55562,"id":"24656e39f073767c"}||{"partitionId":"","groupId":0,"netName":"GND","layerId":2,"width":0.2,"name":"POUR5","order":1,"path":[["R",-3720,3660,4050,3670,0,0]],"pourType":{"pourType":"SOLID","fineness":8},"keepIsland":false,"locked":false,"zIndex":-1}|
+{"type":"POUR","ticket":55615,"id":"beeffb13d8eae1c8"}||{"partitionId":"","groupId":0,"netName":"GND","layerId":1,"width":0.2,"name":"POUR4","order":2,"path":[["R",-3720,3680,4055,3675,0,0]],"pourType":{"pourType":"SOLID","fineness":8},"keepIsland":false,"locked":false,"zIndex":-1}|
+{"type":"POURED","ticket":56290,"id":"[\"POURED\",\"24656e39f073767c\"]"}||{"pourFill":[{"strokeWidth":0,"fill":true,"path":[[-86.63110017024324,351.97979000000004,"ARC",-90.03500000005761,-76.23007973682077,341.57241149017693,"L",-76.23066550217717,340.6144120228671,"ARC",6.326946938952091,-76.38605000000003,340.623,"L",-87.01595000000002,340.62300000000005,"ARC",89.99999999999942,-88.42595000000003,339.213,"L",-88.42595000000001,335.276,"ARC",90.00000000000057,-87.01595000000002,333.86600000000004,"L",-76.38605000000003,333.866,"ARC",6.158476908668547,-76.23478681920079,333.87413715002697,"L",-76.24258120519212,321.1266819685575,"ARC",5.840005070776414,-76.38605000000003,321.13399999999996,"L",-87.01595000000002,321.134,"ARC",89.99999999999942,-88.42595000000003,319.724,"L",-88.42595000000001,315.787,"ARC",90.00000000000057,-87.01595000000002,314.377,"L",-76.38605000000003,314.37699999999995,"ARC",5.671622882226757,-76.2467040536664,314.3839024598267,"L",-76.3233699068593,188.99948749629118,"ARC",89.95830000000961,-63.102863697508624,175.77897009357542,"L",-11.9201629095685,175.7789704190659,"ARC",-90.04398311757491,-1.5202165001066774,165.38707380260564,"L",-1.5202200302511741,110.25984000703433,"ARC",-90.02461105631596,-11.920965764406715,99.8588199713518,"L",-86.72425345732469,99.85881999894013,"ARC",90.02235300976683,-99.94541999893957,86.6376534573954,"L",-99.94541997159862,11.834366994863656,"ARC",-90.01145203383527,-110.34407114460933,1.4336197621438025,"L",-165.46427740779367,1.4336199967040546,"ARC",-89.95576486862453,-175.86558000329364,11.834922589577655,"L",-175.86558001480904,63.01520233667812,"ARC",90.08353721719533,-189.0871476634266,76.23676998518957,"L",-326.8818650508773,76.23676999776526,-342.6684688545828,76.24148993711076,"ARC",-89.98289999994898,-353.06637999999515,86.64250967091371,"L",-353.0663800000025,153.5856006856039,"ARC",-90.02770000002572,-342.66034098761617,163.9866201644483,"L",-303.97973521145303,163.96795012544044,"ARC",-45.02299999995844,-296.62692021194863,160.92421908940455,"L",-287.237170561473,151.534469438527,"ARC",90.0120233370848,-285.2429202388872,151.5346786820712,"L",-275.85755252309235,160.92398623063627,"ARC",-44.96534094919903,-268.50016681939286,163.9679500087295,"L",-165.46455,163.96795,"ARC",90,-164.05455,165.37795,"L",-164.05455001682768,268.4167241453733,"ARC",-44.92227509019625,-161.00666753518578,275.77093134922137,"L",-151.61713943852698,285.1604594385269,"ARC",90,-151.61713943852698,287.154500561473,"L",-161.0066673102987,296.5440284258559,"ARC",-44.9252468151719,-164.054550473819,303.89878589646645,"L",-163.99467177991392,341.59529960949413,"ARC",-89.9090000000204,-153.59366095948585,351.97979000000294,"L",-86.63110017024324,351.97979000000004],[-104.84000000000003,311.95885209586726,"L",-94.72668621971351,322.0721658761538,"ARC",-22.941846828627803,-94.15888474235362,322.4484,"L",-90.95255000000003,322.44839999999994,"ARC",89.99999999999943,-89.54255000000003,323.85839999999996,"L",-89.54255000000003,326.2206,"ARC",65.14520055458648,-90.3598986353682,327.5,"ARC",65.1452005545865,-89.54255000000003,328.7794,"L",-89.54255000000003,331.14160000000004,"ARC",90.00000000000058,-90.95255000000003,332.5516,"L",-93.49738474235365,332.5516,"ARC",-22.941846828627803,-94.06518621971354,332.9278341238462,"L",-95.98792604793373,334.8505739520663,"ARC",44.999999999999275,-97.33850000000001,335.41,"L",-102.21582791394536,335.41,-102.28607629445753,335.4694389951658,"ARC",131.03174247489167,-106.61079,333.4999999999989,"ARC",131.03174247489184,-102.2860762944559,331.53056100483565,"L",-102.21582791394539,331.59,-98.98225119688762,331.59,"ARC",18.542873604171376,-99.05545000000004,331.14160000000004,"L",-99.05545000000004,328.7794,"ARC",65.1452005545865,-98.23810136463187,327.5,"ARC",65.14520055458648,-99.05545000000004,326.2206,"L",-99.05545000000004,323.85839999999996,"ARC",24.531593662841033,-98.92817277582063,323.27297512831177,"L",-108.10057395206633,314.1005739520662,"ARC",45.000000000000625,-108.66000000000003,312.7499999999999,"L",-108.66,189.5411479041326,-158.8505739520663,139.3505739520663,"ARC",45,-159.41,138,"L",-159.41,111,"ARC",45.00000000000031,-158.8505739520663,109.64942604793369,"L",-146.1121741329193,96.91102622878671,-146.10453074324028,96.8193234060086,"ARC",82.06348494972548,-143.68067659398804,94.39546925675951,"L",-143.58897377121332,94.3878258670807,-134.41,85.2088520958674,-134.41,46.58053193892688,-134.41621077175313,46.47936808027051,-134.42098250071547,46.45517312911216,-134.42514226978082,46.44541693290968,-134.43718570696117,46.42814156745788,-134.46945902376564,46.39160226221875,-134.52962140888985,46.335181352118354,-134.61218192089936,46.26828598157392,-134.90627677299108,46.06139725574603,-135.2657655292388,45.82421576330564,"ARC",1.8831932928494126,-135.3040221334435,45.79806267371732,"L",-135.6889251519719,45.5255462185215,"ARC",3.4079166779009142,-135.7558909638758,45.475078436230774,"L",-135.94543736904598,45.32318555207024,"ARC",3.2195328493425563,-136.00584066450938,45.27192958522288,"ARC",3.3664947209794605,-136.22179788535846,45.07688773281866,"ARC",137.361972021425,-132.6904823299108,36.54780864035684,"ARC",137.36197202142466,-129.5179284884408,45.21405127351369,"L",-129.6259783515739,45.31640408615715,"ARC",3.3074272263222113,-129.68665089080014,45.37064259200158,"L",-130.32467696299807,45.90870188456616,-130.5405524550166,46.11240607092844,-130.58233516189793,46.15960815820089,-130.59,46.17018119031865,-130.59,86,"ARC",45.0000000000003,-131.1494260479337,87.35057395206631,"L",-140.7988520958674,97,-137.2088520958674,100.59,-48,100.59,"ARC",44.99999999999966,-46.649426047933694,101.14942604793369,"L",-9.224487953905756,138.57436414196167,"ARC",155.21889150097792,-4.1651036257913825,145.90468362638214,"ARC",155.21889150097832,-11.83112180130537,141.37002610282724,"L",-48.79114790413262,104.41,-138,104.41,"ARC",45,-139.3505739520663,103.8505739520663,"L",-143.5,99.70114790413263,-155.59,111.79114790413261,-155.59,137.2088520958674,-105.3994260479337,187.3994260479337,"ARC",45.00000000000006,-104.83999999999999,188.75,"L",-104.84000000000003,311.95885209586726],[-130.49702056147302,108.50297943852696,"ARC",89.9999999999992,-128.50297943852698,108.50297943852696,"L",-94.56185394157269,142.44410493548125,"ARC",89.9999999999992,-94.56185394157269,144.4381460584273,"L",-114.71439720538929,164.5906893222439,"ARC",90.0000000000008,-116.70843832833536,164.5906893222439,"L",-150.64956382528962,130.64956382528962,"ARC",90,-150.64956382528962,128.65552270234357,"L",-130.49702056147302,108.50297943852696],[-139.25197559055118,36.5467,"ARC",89.99999999999943,-137.84197559055116,37.9567,"L",-137.8419755905512,45.0433,"ARC",90,-139.25197559055118,46.4533,"L",-146.33857559055116,46.4533,"ARC",89.99999999999943,-147.74857559055118,45.0433,"L",-147.74857559055116,37.9567,"ARC",90,-146.33857559055116,36.5467,"L",-139.25197559055118,36.5467],[-7.5,128.23567559055118,"ARC",180,-7.5,137.35487559055116,"ARC",180,-7.5,128.23567559055118]],"id":"33045ae25d3b94cf"},{"strokeWidth":1,"fill":false,"path":[[-81.70100000000002,317.7555,"L",-81.70100000000002,320.734]],"id":"34079141be2ce6d3"},{"strokeWidth":1,"fill":false,"path":[[-81.70100000000002,317.7555,"L",-81.70100000000002,314.777]],"id":"37a7ca7b37bbfd96"},{"strokeWidth":1,"fill":false,"path":[[-81.70100000000002,317.7555,"L",-88.02595000000002,317.7555]],"id":"ac730b70a33f0616"},{"strokeWidth":1,"fill":false,"path":[[-81.70100000000002,337.2445,"L",-81.70100000000002,340.223]],"id":"032a94b1dee3df63"},{"strokeWidth":1,"fill":false,"path":[[-81.70100000000002,337.2445,"L",-81.70100000000002,334.266]],"id":"92de1f6cfbb79b5c"},{"strokeWidth":1,"fill":false,"path":[[-81.70100000000002,337.2445,"L",-88.02595000000002,337.2445]],"id":"03ebf13232464973"}]}|
+{"type":"POURED","ticket":56287,"id":"[\"POURED\",\"beeffb13d8eae1c8\"]"}||{"pourFill":[{"strokeWidth":0,"fill":true,"path":[[-164.05455,165.37795,"L",-164.05455001682768,268.4167241453733,"ARC",-44.92227509019625,-161.00666753518578,275.77093134922137,"L",-151.61713943852698,285.1604594385269,"ARC",90,-151.61713943852698,287.154500561473,"L",-161.0066673102987,296.5440284258559,"ARC",-44.9252468151719,-164.054550473819,303.89878589646645,"L",-163.99467177991392,341.59529960949413,"ARC",-89.9090000000204,-153.59366095948585,351.97979000000294,"L",-86.63110017024324,351.97979000000004,"ARC",-90.03500000005761,-76.23007973682077,341.57241149017693,"L",-76.3233699068593,188.99948749629118,"ARC",89.95830000000961,-63.102863697508624,175.77897009357542,"L",-11.9201629095685,175.7789704190659,"ARC",-90.04398311757491,-1.5202165001066774,165.38707380260564,"L",-1.5202200302511741,110.25984000703433,"ARC",-90.02461105631596,-11.920965764406715,99.8588199713518,"L",-86.72425345732469,99.85881999894013,"ARC",90.02235300976683,-99.94541999893957,86.6376534573954,"L",-99.94541997159862,11.834366994863656,"ARC",-90.01145203383527,-110.34407114460933,1.4336197621438025,"L",-165.46427740779367,1.4336199967040546,"ARC",-89.95576486862453,-175.86558000329364,11.834922589577655,"L",-175.86558001480904,63.01520233667812,"ARC",90.08353721719533,-189.0871476634266,76.23676998518957,"L",-326.8818650508773,76.23676999776526,-342.6684688545828,76.24148993711076,"ARC",-89.98289999994898,-353.06637999999515,86.64250967091371,"L",-353.0663800000025,153.5856006856039,"ARC",-90.02770000002572,-342.66034098761617,163.9866201644483,"L",-303.97973521145303,163.96795012544044,"ARC",-45.02299999995844,-296.62692021194863,160.92421908940455,"L",-287.237170561473,151.534469438527,"ARC",90.0120233370848,-285.2429202388872,151.5346786820712,"L",-275.85755252309235,160.92398623063627,"ARC",-44.96534094919903,-268.50016681939286,163.9679500087295,"L",-165.46455,163.96795,"ARC",90,-164.05455,165.37795],[-162.71374457039508,110.71086103232794,"ARC",90,-164.70778569334112,110.71086103232794,"L",-167.49166509087254,107.9269816347965,"ARC",89.9999999999996,-167.49166509087257,105.93294051185045,"L",-159.97519071753766,98.41646613851556,"ARC",90,-157.9811495945916,98.41646613851556,"L",-155.1972701970602,101.200345536047,"ARC",89.99999999999955,-155.19727019706016,103.19438665899305,"L",-162.71374457039505,110.71086103232794],[-148.58363099705383,106.36215309292119,"ARC",-48.84232038169796,-148.41439012170494,105.91138964163711,"ARC",23.987520936286245,-148.33129967201825,105.33129967201828,"ARC",65.14520055458658,-149.81392485053073,105.00458001883061,"L",-151.48425248904957,103.33425238031174,"ARC",89.9999999999996,-151.4842524890496,101.34021125736568,"L",-146.75165751324613,96.60761628156223,"ARC",35.3998198479691,-145.98978525594362,96.21438317012314,"ARC",117.20162230849917,-141.66313131620322,95.14470006128747,"ARC",117.20162230849894,-142.68956499619983,99.48181778717041,"ARC",11.709206680253843,-142.76056909859352,99.7605690985936,"ARC",23.987763479953742,-142.18047317360023,99.67747904889362,"ARC",-48.670715001399756,-141.73094854038146,99.5094731064679,"L",-140.16562480566972,97.94414937175621,-140.16562480566972,95.53552309846287,-144.14584954261747,91.55529836151514,"ARC",45.00000000000031,-144.70527559055117,90.20472440944883,"L",-144.70528,46.5433,"ARC",-11.159936872185938,-144.71407281022763,46.4533,"L",-146.33857559055116,46.4533,"ARC",89.99999999999943,-147.74857559055118,45.0433,"L",-147.74857559055116,37.9567,"ARC",90,-146.33857559055116,36.5467,"L",-139.25197559055118,36.5467,"ARC",89.99999999999943,-137.84197559055116,37.9567,"L",-137.8419755905512,45.0433,"ARC",90,-139.25197559055118,46.4533,"L",-140.87648718977235,46.4533,"ARC",-10.910417855708715,-140.88527559055117,46.54127496470245,"L",-140.88527559055117,89.41357650531621,-136.90505085360343,93.39380124226396,"ARC",45.000000000000284,-136.34562480566973,94.74437519433027,"L",-136.34562480566973,98.73529727588883,"ARC",45.0000000000006,-136.90505085360343,100.08587122795512,"L",-139.02856515076735,102.2093892290714,"ARC",-20.078799053243614,-139.1448964526531,102.37577062041547,"L",-38.21422937958454,102.37577062041547,"ARC",44.99999999999966,-36.86365542751823,102.93519666834915,"L",-10.46634374424346,129.33250835162394,"ARC",153.024638773057,-3.285653001727188,134.53574436020747,"ARC",153.02463877305667,-12.045322423881188,133.1558254802514,"L",-39.00537728371716,106.19577062041546,-141.5211110870226,106.19577062041546,"ARC",-22.893075868296876,-142.18718734303926,106.33122857472333,"L",-144.34021125736564,108.48425248904965,"ARC",48.84254164070089,-145.43172260417265,108.89406222703954,"ARC",-48.70220223709188,-145.88147335233475,109.06229372668648,"L",-152.09,115.27082037435171,-152.09,118.09288353806717,-146.194386658993,112.1972701970602,"ARC",90,-144.20034553604697,112.1972701970602,"L",-141.41646613851555,114.98114959459164,"ARC",89.99999999999955,-141.41646613851552,116.9751907175377,"L",-148.93294051185043,124.49166509087259,"ARC",90,-150.92698163479648,124.49166509087259,"L",-152.09,123.32864672566906,-152.09,137.2088520958674,-102.6494260479337,186.6494260479337,"ARC",45,-102.09,188,"L",-102.08999999999999,331.71582791394536,-102.03056100483522,331.7860762944564,"ARC",131.0317424748756,-103.99999999999883,336.11079,"ARC",131.03174247487516,-105.9694389951663,331.78607629445816,"L",-105.91,331.71582791394525,-105.91,188.7911479041326,-155.3505739520663,139.3505739520663,"ARC",45,-155.91,138,"L",-155.91,114.4796724702191,"ARC",45.00000000000031,-155.3505739520663,113.12909851815279,"L",-148.58363099705383,106.36215309292119],[-130.49702056147302,108.50297943852696,"ARC",89.9999999999992,-128.50297943852698,108.50297943852696,"L",-94.56185394157269,142.44410493548125,"ARC",89.9999999999992,-94.56185394157269,144.4381460584273,"L",-114.71439720538929,164.5906893222439,"ARC",90.0000000000008,-116.70843832833536,164.5906893222439,"L",-150.64956382528962,130.64956382528962,"ARC",90,-150.64956382528962,128.65552270234357,"L",-130.49702056147302,108.50297943852696],[-137.74857559055118,41.5,"ARC",180,-127.84197559055116,41.5,"ARC",180,-137.74857559055118,41.5],[-7.5,138.23567559055118,"ARC",180,-7.5,147.35487559055116,"ARC",180,-7.5,138.23567559055118]],"id":"904553bda016fffb"},{"strokeWidth":1,"fill":false,"path":[[-161.34446764396637,104.56366358542175,"L",-159.23835009620223,106.66978113318588]],"id":"b9c10f3a894e5a5a"},{"strokeWidth":1,"fill":false,"path":[[-161.34446764396637,104.56366358542175,"L",-163.45058519173045,102.45754603765762]],"id":"a54cc1d3f00aaf23"},{"strokeWidth":1,"fill":false,"path":[[-161.34446764396637,104.56366358542175,"L",-156.8720526083005,100.0912485497559]],"id":"cec052a169dd93de"},{"strokeWidth":1,"fill":false,"path":[[-161.34446764396637,104.56366358542175,"L",-165.81688267963222,109.03607862108761]],"id":"c9c8770a472489db"},{"strokeWidth":1,"fill":false,"path":[[-147.56366358542172,118.3444676439664,"L",-145.4575460376576,120.45058519173053]],"id":"098305a40966f041"},{"strokeWidth":1,"fill":false,"path":[[-147.56366358542172,118.3444676439664,"L",-149.66978113318584,116.23835009620227]],"id":"7f8d5e7af7ea6522"},{"strokeWidth":1,"fill":false,"path":[[-147.56366358542172,118.3444676439664,"L",-143.09124854975587,113.87205260830055]],"id":"20ce65b83c6e5640"}]}|
+{"type":"FILL","ticket":53153,"id":"187d92108d84042a"}||{"partitionId":"","groupId":0,"netName":"","layerId":12,"width":1,"fillStyle":"SOLID","path":[["R",-1295,1095,285,480,135,0]],"locked":false,"zIndex":-1,"isBridgingCopper":false,"networkList":[],"preNet":"","refs":null}|
+{"type":"ATTR","ticket":51985,"id":"a6b3b6eecffd0501efb84153"}|||
+{"type":"ATTR","ticket":51986,"id":"a6b3b6eecffd0501c13"}|||
+{"type":"ATTR","ticket":51996,"id":"c1c881991e839bd9b14762"}|||
+{"type":"ATTR","ticket":51997,"id":"c1c881991e839bd9fdcae088"}|||
+{"type":"ATTR","ticket":52007,"id":"d6471426ddca7e7fb14762"}|||
+{"type":"ATTR","ticket":52008,"id":"d6471426ddca7e7ffdcae088"}|||
+{"type":"RULE_SELECTOR","ticket":53783,"id":"[\"RULE_SELECTOR\",[\"NET\",\"\"]]"}|||
+{"type":"NET","ticket":54447,"id":"[\"NET\",\"CAN1 H\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":"DP1","isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"NET","ticket":54446,"id":"[\"NET\",\"CAN1 L\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":"DP1","isPositiveNet":true,"equalLengthGroupName":null}|
+{"type":"ATTR","ticket":52521,"id":"d1a1d40d5d699753c7a4cff4fa9e7c38"}|||
+{"type":"ATTR","ticket":52522,"id":"d1a1d40d5d699753c0c84d88f5743efc"}|||
+{"type":"PAD_NET","ticket":52880,"id":"[\"PAD_NET\",\"32997921d7305655\",\"1\",\"e11\"]"}|||
+{"type":"PAD_NET","ticket":52881,"id":"[\"PAD_NET\",\"32997921d7305655\",\"2\",\"e12\"]"}|||
+{"type":"PAD_NET","ticket":52882,"id":"[\"PAD_NET\",\"32997921d7305655\",\"3\",\"e13\"]"}|||
+{"type":"PAD_NET","ticket":52883,"id":"[\"PAD_NET\",\"32997921d7305655\",\"4\",\"e14\"]"}|||
+{"type":"COMPONENT","ticket":52879,"id":"32997921d7305655"}|||
+{"type":"ATTR","ticket":52884,"id":"32997921d7305655e19"}|||
+{"type":"ATTR","ticket":52885,"id":"32997921d7305655e20"}|||
+{"type":"ATTR","ticket":52886,"id":"32997921d7305655e0"}|||
+{"type":"PAD_NET","ticket":55580,"id":"[\"PAD_NET\",\"15f8c0b2862b63b2\",\"1\",\"e11\"]"}||{"partitionId":"","padNet":"CAN1 H","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":55581,"id":"[\"PAD_NET\",\"15f8c0b2862b63b2\",\"2\",\"e12\"]"}||{"partitionId":"","padNet":"CAN1 L","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":55582,"id":"[\"PAD_NET\",\"15f8c0b2862b63b2\",\"3\",\"e13\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":55583,"id":"[\"PAD_NET\",\"15f8c0b2862b63b2\",\"4\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":55579,"id":"15f8c0b2862b63b2"}||{"partitionId":"","groupId":0,"layerId":1,"x":-1500,"y":1070,"angle":225,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I6","Unique ID":"gge4","DeviceName":"{\"name\":\"GH1.25-2P卧贴_C9900015099\",\"source\":\"\",\"uuid\":\"ed38ffeed26f96e6\"}"},"locked":false,"zIndex":-1,"pinSwap":false,"pinSwapInfo":{"15f8c0b2862b63b2e11":{"pinClass":"","differentialPairClass":""},"15f8c0b2862b63b2e12":{"pinClass":"","differentialPairClass":""},"15f8c0b2862b63b2e13":{"pinClass":"","differentialPairClass":""},"15f8c0b2862b63b2e14":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":55584,"id":"15f8c0b2862b63b2e19"}||{"partitionId":"","groupID":0,"parentId":"15f8c0b2862b63b2","layerId":3,"x":null,"y":null,"key":"Footprint","value":"8f77e5906b2b8a6b","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":225,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":19,"specialColor":null}|
+{"type":"ATTR","ticket":55585,"id":"15f8c0b2862b63b2e20"}||{"partitionId":"","groupID":0,"parentId":"15f8c0b2862b63b2","layerId":3,"x":-1344.6886,"y":1081.8331,"key":"Designator","value":"CN2","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":225,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":20,"specialColor":null}|
+{"type":"ATTR","ticket":55586,"id":"15f8c0b2862b63b2e0"}||{"partitionId":"","groupID":0,"parentId":"15f8c0b2862b63b2","layerId":3,"x":null,"y":null,"key":"Device","value":"ed38ffeed26f96e6","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":225,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"PAD_NET","ticket":53184,"id":"[\"PAD_NET\",\"1b4f681caf24387b\",\"1\",\"e23\"]"}||{"partitionId":"","padNet":"CAN1 H","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":53185,"id":"[\"PAD_NET\",\"1b4f681caf24387b\",\"2\",\"e24\"]"}||{"partitionId":"","padNet":"CAN1 L","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":53183,"id":"1b4f681caf24387b"}||{"partitionId":"","groupId":0,"layerId":1,"x":-1377.9528,"y":415,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I3","Unique ID":"gge1","DeviceName":"{\"name\":\"PZ254R-11-02P\",\"source\":\"\",\"uuid\":\"6a1cba898b369fb1\"}"},"locked":false,"zIndex":-1,"pinSwap":false,"pinSwapInfo":{"1b4f681caf24387be23":{"pinClass":"","differentialPairClass":""},"1b4f681caf24387be24":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":53186,"id":"1b4f681caf24387be25"}||{"partitionId":"","groupID":0,"parentId":"1b4f681caf24387b","layerId":3,"x":null,"y":null,"key":"Footprint","value":"7ffcccfdf6d961fa","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":53320,"id":"1b4f681caf24387be26"}||{"partitionId":"","groupID":0,"parentId":"1b4f681caf24387b","layerId":3,"x":-1490.8268,"y":455.433,"key":"Designator","value":"H2","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":53188,"id":"1b4f681caf24387be0"}||{"partitionId":"","groupID":0,"parentId":"1b4f681caf24387b","layerId":3,"x":null,"y":null,"key":"Device","value":"6a1cba898b369fb1","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"PAD_NET","ticket":52870,"id":"[\"PAD_NET\",\"8dfcf9b0ec81efb8\",\"1\",\"e9\"]"}|||
+{"type":"PAD_NET","ticket":52871,"id":"[\"PAD_NET\",\"8dfcf9b0ec81efb8\",\"2\",\"e10\"]"}|||
+{"type":"COMPONENT","ticket":52869,"id":"8dfcf9b0ec81efb8"}|||
+{"type":"ATTR","ticket":52872,"id":"8dfcf9b0ec81efb8e11"}|||
+{"type":"ATTR","ticket":52873,"id":"8dfcf9b0ec81efb8e12"}|||
+{"type":"ATTR","ticket":52874,"id":"8dfcf9b0ec81efb8e0"}|||
+{"type":"DIMENSION","ticket":52699,"id":"14e0d7b39147e5e1"}|||
+{"type":"DIMENSION","ticket":52653,"id":"0691d7a9423cecf4"}|||
+{"type":"COMPONENT","ticket":53918,"id":"42b25a88c6270ce5"}||{"partitionId":"","groupId":0,"layerId":2,"x":-880,"y":3275,"angle":270,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I5","Unique ID":"gge3","DeviceName":"{\"name\":\"GH1.25-2P卧贴_C9900015099\",\"source\":\"\",\"uuid\":\"ed38ffeed26f96e6\"}"},"locked":false,"zIndex":-1,"pinSwap":false,"pinSwapInfo":{"42b25a88c6270ce5e11":{"pinClass":"","differentialPairClass":""},"42b25a88c6270ce5e12":{"pinClass":"","differentialPairClass":""},"42b25a88c6270ce5e13":{"pinClass":"","differentialPairClass":""},"42b25a88c6270ce5e14":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"PAD_NET","ticket":53919,"id":"[\"PAD_NET\",\"42b25a88c6270ce5\",\"1\",\"e11\"]"}||{"partitionId":"","padNet":"CAN1 H","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":53920,"id":"[\"PAD_NET\",\"42b25a88c6270ce5\",\"2\",\"e12\"]"}||{"partitionId":"","padNet":"CAN1 L","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":53921,"id":"[\"PAD_NET\",\"42b25a88c6270ce5\",\"3\",\"e13\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":53922,"id":"[\"PAD_NET\",\"42b25a88c6270ce5\",\"4\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":53923,"id":"42b25a88c6270ce5e19"}||{"partitionId":"","groupID":0,"parentId":"42b25a88c6270ce5","layerId":4,"x":null,"y":null,"key":"Footprint","value":"8f77e5906b2b8a6b","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":270,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":77637,"id":"42b25a88c6270ce5e20"}||{"partitionId":"","groupID":0,"parentId":"42b25a88c6270ce5","layerId":3,"x":-810,"y":3310,"key":"Designator","value":"CN1","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":270,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":20,"specialColor":null}|
+{"type":"ATTR","ticket":53925,"id":"42b25a88c6270ce5e0"}||{"partitionId":"","groupID":0,"parentId":"42b25a88c6270ce5","layerId":4,"x":null,"y":null,"key":"Device","value":"ed38ffeed26f96e6","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":270,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"PAD_NET","ticket":56279,"id":"[\"PAD_NET\",\"7830b39fb5d6c88c\",\"1\",\"e9\"]"}||{"partitionId":"","padNet":"CAN1 H","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":56280,"id":"[\"PAD_NET\",\"7830b39fb5d6c88c\",\"2\",\"e10\"]"}||{"partitionId":"","padNet":"CAN1 L","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":56278,"id":"7830b39fb5d6c88c"}||{"partitionId":"","groupId":0,"layerId":1,"x":-75,"y":1377.9528,"angle":90,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I4","Unique ID":"gge2","DeviceName":"{\"name\":\"PM254R-11-02-H85\",\"source\":\"\",\"uuid\":\"433384d5e81cda77\"}"},"locked":false,"zIndex":-1,"pinSwap":false,"pinSwapInfo":{"7830b39fb5d6c88ce9":{"pinClass":"","differentialPairClass":""},"7830b39fb5d6c88ce10":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":56281,"id":"7830b39fb5d6c88ce11"}||{"partitionId":"","groupID":0,"parentId":"7830b39fb5d6c88c","layerId":3,"x":null,"y":null,"key":"Footprint","value":"9e7a75ff06acebf8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":56282,"id":"7830b39fb5d6c88ce12"}||{"partitionId":"","groupID":0,"parentId":"7830b39fb5d6c88c","layerId":3,"x":-111.496,"y":1262.6168,"key":"Designator","value":"U1","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":56283,"id":"7830b39fb5d6c88ce0"}||{"partitionId":"","groupID":0,"parentId":"7830b39fb5d6c88c","layerId":3,"x":null,"y":null,"key":"Device","value":"433384d5e81cda77","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"LINE","ticket":53251,"id":"0c4949104e8068bc"}|||
+{"type":"LINE","ticket":53252,"id":"b60d74b4110c6cee"}|||
+{"type":"LINE","ticket":53253,"id":"cfba34fd3ca8ad27"}|||
+{"type":"LINE","ticket":53254,"id":"725e3b21a8d4024e"}|||
+{"type":"LINE","ticket":53255,"id":"b9bd33e98b3c3b12"}|||
+{"type":"LINE","ticket":53256,"id":"b0774773bd5ba821"}|||
+{"type":"LINE","ticket":53263,"id":"3203aaa8c6380ab6"}|||
+{"type":"LINE","ticket":53264,"id":"69484f44f740d30c"}|||
+{"type":"LINE","ticket":53265,"id":"0750866fa9c2c821"}|||
+{"type":"LINE","ticket":53266,"id":"250423e2f6327234"}|||
+{"type":"LINE","ticket":53267,"id":"5faad97f6d7988f6"}|||
+{"type":"LINE","ticket":53268,"id":"336abb653d50a2ae"}|||
+{"type":"LINE","ticket":53279,"id":"3a0473b5be264501"}|||
+{"type":"LINE","ticket":53280,"id":"1b18b0fd627ac707"}|||
+{"type":"LINE","ticket":53281,"id":"504d69048c46359b"}|||
+{"type":"LINE","ticket":53282,"id":"23f18f896dce35de"}|||
+{"type":"LINE","ticket":53283,"id":"6711cc98dc483f87"}|||
+{"type":"LINE","ticket":53284,"id":"7c7f591889a6af37"}|||
+{"type":"LINE","ticket":53285,"id":"4b74b246d6694365"}|||
+{"type":"LINE","ticket":53286,"id":"b4d536bd069e6d31"}|||
+{"type":"LINE","ticket":53287,"id":"e51c702bdd6d5256"}|||
+{"type":"LINE","ticket":53288,"id":"91f0efbb2ed0d5fc"}|||
+{"type":"LINE","ticket":53289,"id":"ac9aab9e09e5c14d"}|||
+{"type":"LINE","ticket":53292,"id":"8ad7add3d1db7ca1"}|||
+{"type":"LINE","ticket":53559,"id":"dc2755b70c69cb10"}|||
+{"type":"LINE","ticket":53560,"id":"f093ff0721806e7f"}|||
+{"type":"LINE","ticket":54198,"id":"262fdea2a9755b10"}|||
+{"type":"LINE","ticket":54199,"id":"7b98aa39059c1db5"}|||
+{"type":"LINE","ticket":53350,"id":"9a572b4778d378b3"}|||
+{"type":"LINE","ticket":53351,"id":"85e54179304f971e"}|||
+{"type":"LINE","ticket":53352,"id":"9b9c021c053989ca"}|||
+{"type":"LINE","ticket":53353,"id":"d3d196ed9e1df78f"}|||
+{"type":"LINE","ticket":53354,"id":"9ae19161602127b9"}|||
+{"type":"LINE","ticket":53355,"id":"164c3d46d7b3b971"}|||
+{"type":"LINE","ticket":53356,"id":"5cf5e9f88dddb787"}|||
+{"type":"PAD","ticket":53365,"id":"d5748eded044c714"}|||
+{"type":"PAD","ticket":53366,"id":"fe56c0befd207d63"}|||
+{"type":"LINE","ticket":53660,"id":"7619034dd5d107d6"}|||
+{"type":"LINE","ticket":53369,"id":"97d519ba709c60d0"}|||
+{"type":"LINE","ticket":53370,"id":"0d9fd2e32c53c4ae"}|||
+{"type":"LINE","ticket":55622,"id":"85a8d6a621d935f1"}|||
+{"type":"LINE","ticket":53981,"id":"2cb877de7d2703b9"}|||
+{"type":"LINE","ticket":53982,"id":"87ca9c83d03f62f7"}|||
+{"type":"LINE","ticket":54193,"id":"ead85cc12997c73c"}|||
+{"type":"LINE","ticket":54200,"id":"6b829b27374ffc2f"}|||
+{"type":"LINE","ticket":53379,"id":"3a8e1217a6c0f209"}|||
+{"type":"LINE","ticket":53380,"id":"fef5b4a56ae43ea2"}|||
+{"type":"LINE","ticket":53381,"id":"7bca5524148914df"}|||
+{"type":"LINE","ticket":53382,"id":"74b8babb45024160"}|||
+{"type":"LINE","ticket":53998,"id":"f9e0b65f5c30e3d1"}|||
+{"type":"LINE","ticket":54207,"id":"a2bdcfbdf1ae2e3a"}|||
+{"type":"LINE","ticket":53997,"id":"7a80406d32e67beb"}|||
+{"type":"LINE","ticket":53979,"id":"d1308287299565b6"}|||
+{"type":"LINE","ticket":53980,"id":"13aa4c1d59861dbd"}|||
+{"type":"LINE","ticket":53995,"id":"49ec6756be056f85"}|||
+{"type":"LINE","ticket":53996,"id":"212ebbdf0011be7a"}|||
+{"type":"LINE","ticket":53397,"id":"16bc053b2b53cfca"}|||
+{"type":"LINE","ticket":53398,"id":"20fb05265c7a6781"}|||
+{"type":"LINE","ticket":53399,"id":"e1378191c2bdaad2"}|||
+{"type":"LINE","ticket":53400,"id":"12aed2d251fe1d1f"}|||
+{"type":"LINE","ticket":53401,"id":"5add473d057090dd"}|||
+{"type":"LINE","ticket":53402,"id":"7d2562c20e693aa6"}|||
+{"type":"LINE","ticket":53403,"id":"825ec447d4ff91b8"}|||
+{"type":"LINE","ticket":53404,"id":"c1bb30e5b5c00ea0"}|||
+{"type":"LINE","ticket":53405,"id":"0f5271d10a25e5e1"}|||
+{"type":"LINE","ticket":53406,"id":"d6ee804d86fbb356"}|||
+{"type":"LINE","ticket":53407,"id":"b18c0eff1c1fadf1"}|||
+{"type":"LINE","ticket":53408,"id":"5c50d5af40cbb297"}|||
+{"type":"LINE","ticket":53409,"id":"fe74ba82e5c6af08"}|||
+{"type":"LINE","ticket":53410,"id":"aff0f35449e42266"}|||
+{"type":"LINE","ticket":53411,"id":"ae9fa856db1d1577"}|||
+{"type":"LINE","ticket":53412,"id":"9cebf312cef4a76a"}|||
+{"type":"LINE","ticket":53413,"id":"0ea10635a7b5c330"}|||
+{"type":"LINE","ticket":53414,"id":"a6b8cf78c12d113c"}|||
+{"type":"LINE","ticket":53415,"id":"2a3d845963b047b5"}|||
+{"type":"LINE","ticket":53416,"id":"782faee3927b0a6e"}|||
+{"type":"LINE","ticket":53417,"id":"2806dda9de8441a5"}|||
+{"type":"VIA","ticket":53418,"id":"ab096a4e9e52b94a"}|||
+{"type":"VIA","ticket":53419,"id":"726c645d44b06492"}|||
+{"type":"VIA","ticket":53420,"id":"6a8b26eb5d4b30d9"}|||
+{"type":"TEARDROP","ticket":53473,"id":"315f8cf6b4b8d195"}|||
+{"type":"TEARDROP","ticket":53474,"id":"24f141a6ef2a83f9"}|||
+{"type":"TEARDROP","ticket":53475,"id":"0594720ac2f747e8"}|||
+{"type":"TEARDROP","ticket":53476,"id":"b2b77a991e0b7257"}|||
+{"type":"TEARDROP","ticket":53477,"id":"48c69929d1a75724"}|||
+{"type":"TEARDROP","ticket":53478,"id":"3e0c77813d226a56"}|||
+{"type":"TEARDROP","ticket":53457,"id":"061839f5672388a4"}|||
+{"type":"TEARDROP","ticket":53458,"id":"a9be40ee788bbdbe"}|||
+{"type":"TEARDROP","ticket":53459,"id":"55973e4c38ce1c7e"}|||
+{"type":"TEARDROP","ticket":53460,"id":"3c322f317f87a5b2"}|||
+{"type":"VIA","ticket":55838,"id":"a3d4524c705bb089"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","ruleName":"","centerX":-1040,"centerY":3335,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":55696,"id":"6a3821b012ed6fea"}|||
+{"type":"TEARDROP","ticket":53479,"id":"72c35ba4596917b6"}|||
+{"type":"TEARDROP","ticket":53480,"id":"aabce35716e51d6f"}|||
+{"type":"TEARDROP","ticket":53481,"id":"008d3c5a867d0674"}|||
+{"type":"TEARDROP","ticket":53482,"id":"d28b0469be56658f"}|||
+{"type":"TEARDROP","ticket":53483,"id":"18fbbfeefd47dd9f"}|||
+{"type":"TEARDROP","ticket":53484,"id":"685b980243eb9ab2"}|||
+{"type":"TEARDROP","ticket":53485,"id":"032275080495878c"}|||
+{"type":"TEARDROP","ticket":53486,"id":"34443630565cf61d"}|||
+{"type":"TEARDROP","ticket":53487,"id":"270ccffd0cdfec33"}|||
+{"type":"TEARDROP","ticket":53488,"id":"39d2fc2eeea4cf38"}|||
+{"type":"TEARDROP","ticket":53499,"id":"35e2a6807dabb844"}|||
+{"type":"TEARDROP","ticket":53500,"id":"f8612e4628f04b20"}|||
+{"type":"TEARDROP","ticket":53501,"id":"97f1968a345863a9"}|||
+{"type":"TEARDROP","ticket":53502,"id":"878b5ce43cacbad1"}|||
+{"type":"TEARDROP","ticket":53503,"id":"de6336cc906fa100"}|||
+{"type":"TEARDROP","ticket":53504,"id":"480da7b82f6e1a2b"}|||
+{"type":"TEARDROP","ticket":53505,"id":"6390bd9d3243458b"}|||
+{"type":"TEARDROP","ticket":53506,"id":"8fbfbc9abd46ffe6"}|||
+{"type":"TEARDROP","ticket":53507,"id":"fed3e0408bc4a995"}|||
+{"type":"TEARDROP","ticket":53508,"id":"fc80eba4a1da0e48"}|||
+{"type":"TEARDROP","ticket":53519,"id":"fc3583e46dd55607"}|||
+{"type":"TEARDROP","ticket":53520,"id":"9c60683cb3085764"}|||
+{"type":"TEARDROP","ticket":53521,"id":"36b6f9534782e8df"}|||
+{"type":"TEARDROP","ticket":53522,"id":"b0ba885798dc5fbd"}|||
+{"type":"TEARDROP","ticket":53523,"id":"282c700c67bd2502"}|||
+{"type":"TEARDROP","ticket":53524,"id":"f52b16d4d408750b"}|||
+{"type":"TEARDROP","ticket":53525,"id":"c71183d3f6537ce2"}|||
+{"type":"TEARDROP","ticket":53526,"id":"d9f9ca29cbaedbff"}|||
+{"type":"TEARDROP","ticket":53527,"id":"9b12ff09dfa182b1"}|||
+{"type":"TEARDROP","ticket":53528,"id":"86864b7e521080bc"}|||
+{"type":"TEARDROP","ticket":53539,"id":"3bbdadd61ae02d24"}|||
+{"type":"TEARDROP","ticket":53540,"id":"78d2faef0fd05c28"}|||
+{"type":"TEARDROP","ticket":53792,"id":"831b4624b2de4628"}|||
+{"type":"TEARDROP","ticket":53793,"id":"314425ec23f78ce7"}|||
+{"type":"TEARDROP","ticket":53543,"id":"b1f9b398e0cffc1f"}|||
+{"type":"TEARDROP","ticket":53794,"id":"4d1a16a644335945"}|||
+{"type":"TEARDROP","ticket":53795,"id":"6df4d3d0563f8de5"}|||
+{"type":"TEARDROP","ticket":53796,"id":"331630e63ef0b1f3"}|||
+{"type":"TEARDROP","ticket":53797,"id":"0a0c80b47f9691ee"}|||
+{"type":"TEARDROP","ticket":53798,"id":"7ac7c568b1e3ad2b"}|||
+{"type":"VIA","ticket":53549,"id":"4030ddf2b6891b7d"}|||
+{"type":"VIA","ticket":53550,"id":"21437bb14f935bc4"}|||
+{"type":"LINE","ticket":53551,"id":"ceab6de0c720db17"}|||
+{"type":"LINE","ticket":53552,"id":"165b199918251ab7"}|||
+{"type":"LINE","ticket":53557,"id":"4885e0871a30d667"}|||
+{"type":"LINE","ticket":53558,"id":"ed2b0124f834b202"}|||
+{"type":"LINE","ticket":53563,"id":"1e74595b429ade21"}|||
+{"type":"LINE","ticket":53564,"id":"799e952bc3ee0adc"}|||
+{"type":"LINE","ticket":53565,"id":"e61c53fb98da5d5d"}|||
+{"type":"LINE","ticket":53568,"id":"6399b71f4b008b3f"}|||
+{"type":"LINE","ticket":55620,"id":"e68a148f3e336f91"}|||
+{"type":"LINE","ticket":53574,"id":"ad1ac071f6eb1006"}|||
+{"type":"LINE","ticket":53575,"id":"ecfdf24541ba909b"}|||
+{"type":"LINE","ticket":53576,"id":"c6b0cf371b920b59"}|||
+{"type":"LINE","ticket":54190,"id":"1ee3b31d57e0b776"}|||
+{"type":"LINE","ticket":54189,"id":"d678ff9d7be9716b"}|||
+{"type":"VIA","ticket":53582,"id":"f6b77346ae6d003c"}|||
+{"type":"VIA","ticket":53583,"id":"c4c36ca9591cd582"}|||
+{"type":"LINE","ticket":53589,"id":"c176040c24d926eb"}|||
+{"type":"LINE","ticket":53590,"id":"153cd7f7779279fa"}|||
+{"type":"LINE","ticket":53591,"id":"42f8f234b797e522"}|||
+{"type":"LINE","ticket":53592,"id":"0792e5849d31f6f8"}|||
+{"type":"LINE","ticket":53596,"id":"6db1aaa0508c3b25"}|||
+{"type":"LINE","ticket":53597,"id":"62a2b65c7a584e25"}|||
+{"type":"LINE","ticket":53604,"id":"71163cf5ab219f83"}|||
+{"type":"LINE","ticket":53605,"id":"b8185b74b92b229d"}|||
+{"type":"LINE","ticket":53612,"id":"f1cfacd31e1fa7db"}|||
+{"type":"LINE","ticket":53613,"id":"b3d4f19c06e803fa"}|||
+{"type":"LINE","ticket":53620,"id":"a7c96126366e5155"}|||
+{"type":"LINE","ticket":53621,"id":"70efe30ad1d39910"}|||
+{"type":"LINE","ticket":53628,"id":"1b66a4b793445560"}|||
+{"type":"LINE","ticket":53629,"id":"ddbe18f0d7a2a41f"}|||
+{"type":"LINE","ticket":53636,"id":"6cfbdd6aa629b392"}|||
+{"type":"LINE","ticket":53637,"id":"cd4951ca00c9e2b5"}|||
+{"type":"LINE","ticket":53644,"id":"7aaf8b765cd3f865"}|||
+{"type":"LINE","ticket":53645,"id":"edd56e5c6822f8fb"}|||
+{"type":"LINE","ticket":53652,"id":"df8db3fffc34121d"}|||
+{"type":"LINE","ticket":53653,"id":"0722490e65db8c6e"}|||
+{"type":"LINE","ticket":54191,"id":"637f96275d36b22d"}|||
+{"type":"LINE","ticket":54192,"id":"f4bbb30db39b827f"}|||
+{"type":"LINE","ticket":53662,"id":"f71d0a094951c0b3"}|||
+{"type":"LINE","ticket":53663,"id":"d6b310f6e126d1c4"}|||
+{"type":"LINE","ticket":53664,"id":"63df0c942e631650"}|||
+{"type":"LINE","ticket":53669,"id":"1a00b6e0e07daa19"}|||
+{"type":"LINE","ticket":53670,"id":"c1258a1f157a7cd8"}|||
+{"type":"LINE","ticket":53677,"id":"7062afa3da630463"}|||
+{"type":"LINE","ticket":53678,"id":"579783875720b6bb"}|||
+{"type":"VIA","ticket":55653,"id":"e3a893d9c3114849"}|||
+{"type":"VIA","ticket":54229,"id":"6c8dfb3c6c2927a2"}|||
+{"type":"LINE","ticket":53701,"id":"85f5e3ef9a1b0388"}|||
+{"type":"LINE","ticket":53702,"id":"0aeb32aba43f072c"}|||
+{"type":"LINE","ticket":53703,"id":"bf4db0cba885e191"}|||
+{"type":"LINE","ticket":53704,"id":"1480c6095f6ccfed"}|||
+{"type":"LINE","ticket":53705,"id":"18d0a465e6eeb599"}|||
+{"type":"LINE","ticket":53709,"id":"fef2fd935b498750"}|||
+{"type":"LINE","ticket":53713,"id":"07444d77f6090586"}|||
+{"type":"LINE","ticket":53719,"id":"75ed81aef6be7cea"}|||
+{"type":"LINE","ticket":55648,"id":"e588448c5a844d4c"}|||
+{"type":"LINE","ticket":54234,"id":"86be45656cac3a07"}|||
+{"type":"LINE","ticket":55633,"id":"fb81ebacbf04fa66"}|||
+{"type":"LINE","ticket":53737,"id":"0cb8c0479ad28d55"}|||
+{"type":"LINE","ticket":53749,"id":"ff76f2926b150bea"}|||
+{"type":"LINE","ticket":53746,"id":"50a3284e1342971d"}|||
+{"type":"VIA","ticket":53763,"id":"42e98acbae19e937"}|||
+{"type":"VIA","ticket":55654,"id":"9501d0b07b9e1d15"}|||
+{"type":"LINE","ticket":53744,"id":"3bd1722c3407574e"}|||
+{"type":"LINE","ticket":53745,"id":"6d8be7bc0b783631"}|||
+{"type":"LINE","ticket":55632,"id":"6001b0dce2447b40"}|||
+{"type":"LINE","ticket":55631,"id":"8c9c4a65f919d66f"}|||
+{"type":"LINE","ticket":55656,"id":"651e41947b5de35a"}|||
+{"type":"LINE","ticket":55657,"id":"61a91aba03d56ec1"}|||
+{"type":"LINE","ticket":54235,"id":"355d3a9f4acfab72"}|||
+{"type":"LINE","ticket":54236,"id":"2c4f7beb5d49be36"}|||
+{"type":"LINE","ticket":53758,"id":"644b230e68a4e47b"}|||
+{"type":"LINE","ticket":55640,"id":"50906a1e13b8f415"}|||
+{"type":"LINE","ticket":54351,"id":"1b885ced7264de77"}|||
+{"type":"LINE","ticket":54352,"id":"2ed529adbd5fc7f1"}|||
+{"type":"VIA","ticket":55594,"id":"375b5daaadd2d341"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1545,"centerY":990,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":55591,"id":"de918edf3335f472"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1425,"centerY":1110,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":53775,"id":"1e431405483da035"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-810,"centerY":3330,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":53776,"id":"7b9730aef91230f4"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-810,"centerY":3220,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"RULE_SELECTOR","ticket":53778,"id":"[\"RULE_SELECTOR\",[\"NET\",\"CHASSIS VCC\"]]"}|||
+{"type":"TEARDROP","ticket":54179,"id":"ac969ccb66d35ecd"}|||
+{"type":"TEARDROP","ticket":54180,"id":"86fd592b99496ce0"}|||
+{"type":"TEARDROP","ticket":54181,"id":"560d5822de1aa3c2"}|||
+{"type":"TEARDROP","ticket":54182,"id":"c8fe0ee802784874"}|||
+{"type":"TEARDROP","ticket":54194,"id":"8d8f96ebf6775f02"}|||
+{"type":"TEARDROP","ticket":54201,"id":"02d69897c503e720"}|||
+{"type":"TEARDROP","ticket":53933,"id":"2ea04e262beed3b2"}|||
+{"type":"TEARDROP","ticket":53934,"id":"d320f323fbf0f505"}|||
+{"type":"TEARDROP","ticket":53969,"id":"81af42977f65fe9d"}|||
+{"type":"TEARDROP","ticket":53970,"id":"ab0832070c30b400"}|||
+{"type":"TEARDROP","ticket":53985,"id":"df06df44de920366"}|||
+{"type":"TEARDROP","ticket":53986,"id":"06cf15d1d2bb3b47"}|||
+{"type":"TEARDROP","ticket":54238,"id":"2def55701a1c45bc"}|||
+{"type":"TEARDROP","ticket":54239,"id":"bbbd6b86158998e9"}|||
+{"type":"TEARDROP","ticket":54230,"id":"71bde16f6769351c"}|||
+{"type":"TEARDROP","ticket":54231,"id":"39cebcc5e64e5fb3"}|||
+{"type":"TEARDROP","ticket":54240,"id":"da7f6a5f02c4884b"}|||
+{"type":"TEARDROP","ticket":54241,"id":"66a60f534c78edd9"}|||
+{"type":"TEARDROP","ticket":53984,"id":"309a604e5ae8365b"}|||
+{"type":"TEARDROP","ticket":54000,"id":"a116b1c220c626ed"}|||
+{"type":"PRIMITIVE","ticket":53823,"id":"[\"PRIMITIVE\",\"ALL\",1]"}|||
+{"type":"PRIMITIVE","ticket":53962,"id":"[\"PRIMITIVE\",\"ALL\",2]"}|||
+{"type":"PRIMITIVE","ticket":53825,"id":"[\"PRIMITIVE\",\"ALL\",12]"}|||
+{"type":"PRIMITIVE","ticket":53826,"id":"[\"PRIMITIVE\",\"ALL\",47]"}|||
+{"type":"VIA","ticket":55652,"id":"c456e3b6fbc8c9eb"}|||
+{"type":"VIA","ticket":54434,"id":"96d8efd8e7e0fc4b"}|||
+{"type":"VIA","ticket":55862,"id":"19df64b130bdf9de"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-815,"centerY":3420,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":55859,"id":"be14caeab07a3032"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-820,"centerY":3120,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":77644,"id":"e31c03bfe5e74acf"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-75,"centerY":1245,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"PRIMITIVE","ticket":53950,"id":"[\"PRIMITIVE\",\"ALL\",4]"}|||
+{"type":"PRIMITIVE","ticket":53951,"id":"[\"PRIMITIVE\",\"ALL\",6]"}|||
+{"type":"PRIMITIVE","ticket":53952,"id":"[\"PRIMITIVE\",\"ALL\",8]"}|||
+{"type":"PRIMITIVE","ticket":53953,"id":"[\"PRIMITIVE\",\"ALL\",10]"}|||
+{"type":"LINE","ticket":55836,"id":"f9eb7c2ea4291df7"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":2,"startX":-1040,"startY":3335,"endX":-973.385,"endY":3335,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55829,"id":"4c4f85bcfb2e48df"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":2,"startX":-973.385,"startY":3335,"endX":-937.99,"endY":3299.605,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55647,"id":"7de78983b07335f4"}|||
+{"type":"LINE","ticket":55649,"id":"c235e7a732533ded"}|||
+{"type":"LINE","ticket":53991,"id":"4803d5836cdd8431"}|||
+{"type":"LINE","ticket":53992,"id":"cc550a65cdb38cb0"}|||
+{"type":"LINE","ticket":53993,"id":"1a2db1c99a2bbbea"}|||
+{"type":"LINE","ticket":53994,"id":"c65a6cc2f38172f7"}|||
+{"type":"LINE","ticket":54286,"id":"8eaa55b3445c14b5"}|||
+{"type":"LINE","ticket":54287,"id":"eb53b2a49f46e0e4"}|||
+{"type":"LINE","ticket":55702,"id":"e11264e9a246714f"}|||
+{"type":"LINE","ticket":55712,"id":"cf2328b7dcbf58b9"}|||
+{"type":"LINE","ticket":55618,"id":"011ef3c8268b115f"}|||
+{"type":"LINE","ticket":55619,"id":"3b0653e83f167c36"}|||
+{"type":"LINE","ticket":55621,"id":"3e474fb6ef6b510e"}|||
+{"type":"LINE","ticket":55625,"id":"f376a10fa5427a36"}|||
+{"type":"LINE","ticket":54196,"id":"a6a555daaa8bd197"}|||
+{"type":"LINE","ticket":54197,"id":"766b100004a16e8a"}|||
+{"type":"LINE","ticket":55626,"id":"8b192e263fb7b3e5"}|||
+{"type":"LINE","ticket":54203,"id":"c76ad26de47f00ce"}|||
+{"type":"LINE","ticket":54204,"id":"6cc0c3c2bbf2237f"}|||
+{"type":"LINE","ticket":54232,"id":"6bbe4e679e8098dc"}|||
+{"type":"LINE","ticket":54233,"id":"11fc81af6c797fb8"}|||
+{"type":"VIA","ticket":54237,"id":"2650818ee2578a58"}|||
+{"type":"TEARDROP","ticket":54242,"id":"bda1d8c3eea8d01a"}|||
+{"type":"TEARDROP","ticket":54243,"id":"44ff26f60ab4efe8"}|||
+{"type":"TEARDROP","ticket":54244,"id":"5f91cbda5b0d48e2"}|||
+{"type":"TEARDROP","ticket":54245,"id":"15077e3ba8ea5862"}|||
+{"type":"TEARDROP","ticket":54246,"id":"5b90ec8884359368"}|||
+{"type":"TEARDROP","ticket":54247,"id":"7f2a426e212ed349"}|||
+{"type":"TEARDROP","ticket":54248,"id":"80f96522d9f6633c"}|||
+{"type":"TEARDROP","ticket":54249,"id":"65135b437eeb28b2"}|||
+{"type":"TEARDROP","ticket":54250,"id":"afd6842226c10c00"}|||
+{"type":"TEARDROP","ticket":54251,"id":"a0c9b25a7c27cbf5"}|||
+{"type":"TEARDROP","ticket":54252,"id":"f2d4d466f55abcbd"}|||
+{"type":"TEARDROP","ticket":54253,"id":"c522b847b82065e1"}|||
+{"type":"TEARDROP","ticket":54254,"id":"4d8c3d344cb49777"}|||
+{"type":"TEARDROP","ticket":54255,"id":"c3b2f236286630f3"}|||
+{"type":"TEARDROP","ticket":54256,"id":"c851c0b57e8ec01d"}|||
+{"type":"TEARDROP","ticket":54257,"id":"d56d295ff570ffb1"}|||
+{"type":"TEARDROP","ticket":54258,"id":"3249221214f0afe2"}|||
+{"type":"TEARDROP","ticket":54259,"id":"8de9a581472de58b"}|||
+{"type":"TEARDROP","ticket":54260,"id":"5da96df2f74f97f4"}|||
+{"type":"TEARDROP","ticket":54261,"id":"8cb2d364c91cab26"}|||
+{"type":"TEARDROP","ticket":54262,"id":"4ddc44838b1e7913"}|||
+{"type":"TEARDROP","ticket":54263,"id":"e01e86425dec221a"}|||
+{"type":"LINE","ticket":55627,"id":"c3cb00ee785934a7"}|||
+{"type":"LINE","ticket":55628,"id":"5f858c1d202aef7c"}|||
+{"type":"LINE","ticket":55643,"id":"8e57e616e0dc2a88"}|||
+{"type":"LINE","ticket":55644,"id":"9902c33703cfa0a3"}|||
+{"type":"LINE","ticket":55642,"id":"5921903941d03f6b"}|||
+{"type":"LINE","ticket":55639,"id":"999f93ec5821fd69"}|||
+{"type":"TEARDROP","ticket":54315,"id":"e7d663c8a97b47c6"}|||
+{"type":"TEARDROP","ticket":54316,"id":"4677fe1920bede53"}|||
+{"type":"TEARDROP","ticket":54317,"id":"6e521218bbd70584"}|||
+{"type":"TEARDROP","ticket":54318,"id":"b98b9eb1537bf378"}|||
+{"type":"TEARDROP","ticket":54319,"id":"9b7275921d6fa687"}|||
+{"type":"TEARDROP","ticket":54320,"id":"bd3388fd344820aa"}|||
+{"type":"TEARDROP","ticket":54321,"id":"0f038b590e1c811f"}|||
+{"type":"TEARDROP","ticket":54322,"id":"26b4f20bc67a86b3"}|||
+{"type":"TEARDROP","ticket":54323,"id":"31284e9097f71f21"}|||
+{"type":"TEARDROP","ticket":54324,"id":"e01cd97eceb034f1"}|||
+{"type":"TEARDROP","ticket":54325,"id":"2105ce01d1864d1f"}|||
+{"type":"TEARDROP","ticket":54326,"id":"67880ef36f708158"}|||
+{"type":"TEARDROP","ticket":54327,"id":"689ae81344793246"}|||
+{"type":"TEARDROP","ticket":54328,"id":"bcde77673bb07661"}|||
+{"type":"TEARDROP","ticket":54329,"id":"423548b16c2a459d"}|||
+{"type":"TEARDROP","ticket":54330,"id":"e62943fe8b8f5221"}|||
+{"type":"TEARDROP","ticket":54331,"id":"c201fe83d497e9bc"}|||
+{"type":"TEARDROP","ticket":54332,"id":"dcb07534993c3077"}|||
+{"type":"TEARDROP","ticket":54333,"id":"4328de7950aea24e"}|||
+{"type":"TEARDROP","ticket":54334,"id":"c823d10f6ba45c7f"}|||
+{"type":"TEARDROP","ticket":54335,"id":"92c20c08eec674a2"}|||
+{"type":"TEARDROP","ticket":54336,"id":"bc0d27c80005bea9"}|||
+{"type":"ARC","ticket":55641,"id":"12a69cafa5e31ca8"}|||
+{"type":"ARC","ticket":55637,"id":"4b7d51fab0c7ca3a"}|||
+{"type":"ARC","ticket":55638,"id":"9042bf1dd84738b0"}|||
+{"type":"LINE","ticket":55636,"id":"29ff78a6788b4f60"}|||
+{"type":"TEARDROP","ticket":54372,"id":"862852e060a1ba26"}|||
+{"type":"TEARDROP","ticket":54373,"id":"b6ed9e6f56d19204"}|||
+{"type":"TEARDROP","ticket":54374,"id":"09253f303c0eb2b7"}|||
+{"type":"TEARDROP","ticket":54375,"id":"a5ca8fdcf0b50a9d"}|||
+{"type":"TEARDROP","ticket":54376,"id":"ce9657762d8f02f2"}|||
+{"type":"TEARDROP","ticket":54377,"id":"516e18821ba3553c"}|||
+{"type":"TEARDROP","ticket":54378,"id":"d1206f9baccbd395"}|||
+{"type":"TEARDROP","ticket":54379,"id":"bd3a0d3773b1c5ba"}|||
+{"type":"TEARDROP","ticket":54380,"id":"81972f8d28ab43b3"}|||
+{"type":"TEARDROP","ticket":54381,"id":"61932d582f04a97c"}|||
+{"type":"TEARDROP","ticket":54382,"id":"8c9e300eac8137cb"}|||
+{"type":"TEARDROP","ticket":54383,"id":"48b09f2d6294bbb1"}|||
+{"type":"TEARDROP","ticket":54384,"id":"47a060c0a863e6f1"}|||
+{"type":"TEARDROP","ticket":54385,"id":"09b055ead3798d2b"}|||
+{"type":"TEARDROP","ticket":54386,"id":"17c6760602430656"}|||
+{"type":"TEARDROP","ticket":54387,"id":"ce49300f553d3083"}|||
+{"type":"TEARDROP","ticket":54388,"id":"f41bb369c62371fe"}|||
+{"type":"TEARDROP","ticket":54389,"id":"eda6d32d46990beb"}|||
+{"type":"TEARDROP","ticket":54390,"id":"406960d05c17896f"}|||
+{"type":"TEARDROP","ticket":54391,"id":"fdf277764c11709b"}|||
+{"type":"TEARDROP","ticket":55521,"id":"29788b4149808788"}|||
+{"type":"TEARDROP","ticket":55522,"id":"53b456852bdb076e"}|||
+{"type":"TEARDROP","ticket":55523,"id":"64af90dd03b33843"}|||
+{"type":"TEARDROP","ticket":55524,"id":"01b695803e7d17e8"}|||
+{"type":"TEARDROP","ticket":55623,"id":"07fbabe4f0601267"}|||
+{"type":"TEARDROP","ticket":55629,"id":"761fea6f2e5d8359"}|||
+{"type":"TEARDROP","ticket":55907,"id":"3c4e1333332822c7"}|||
+{"type":"TEARDROP","ticket":55713,"id":"e8f9c6ee586c8636"}|||
+{"type":"TEARDROP","ticket":55658,"id":"61ebafe0863727d8"}|||
+{"type":"TEARDROP","ticket":55645,"id":"7a50d01279bde64f"}|||
+{"type":"TEARDROP","ticket":55651,"id":"7dfc5b9131cfe0f6"}|||
+{"type":"TEARDROP","ticket":55908,"id":"b4240bee94fad84f"}|||
+{"type":"TEARDROP","ticket":55646,"id":"03d4f88dc58a6b1a"}|||
+{"type":"TEARDROP","ticket":55697,"id":"48cacf92328ecb77"}|||
+{"type":"TEARDROP","ticket":55650,"id":"fd750e291ab08ad1"}|||
+{"type":"TEARDROP","ticket":55635,"id":"505fe452ee137452"}|||
+{"type":"TEARDROP","ticket":55655,"id":"279ae43d563d588b"}|||
+{"type":"TEARDROP","ticket":55634,"id":"c1a6bd290d32d7eb"}|||
+{"type":"TEARDROP","ticket":55624,"id":"bb62c857718e7ff3"}|||
+{"type":"TEARDROP","ticket":55630,"id":"9024e6870d77635b"}|||
+{"type":"RULE_SELECTOR","ticket":54448,"id":"[\"RULE_SELECTOR\",[\"DIFF_PAIR\",\"DP1\"]]"}||{"ruleOrder":4,"ruleKeyValue":{},"copperValue":{},"innerPlaneValue":{},"parent":null}|
+{"type":"LINE","ticket":55659,"id":"1253dd84fddd8798"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1427.9528,"startY":415,"endX":-1427.9528,"endY":902.0472,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55660,"id":"15949761f1d7cae7"}|||
+{"type":"LINE","ticket":55661,"id":"8815914c918340a0"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1438.061,"startY":1042.8577,"endX":-1382.5562,"endY":987.353,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55662,"id":"b4e907782c6e539e"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1382.5562,"startY":987.353,"endX":-1382.5562,"endY":947.4438,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55663,"id":"31d1f55bfad1b432"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1427.9528,"startY":902.0472,"endX":-1382.5562,"endY":947.4438,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55664,"id":"0fbf42dc0eaf59e4"}|||
+{"type":"VIA","ticket":55743,"id":"e2cd92f9207e21d9"}|||
+{"type":"VIA","ticket":55668,"id":"88f6c61e826aa605"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","ruleName":"","centerX":-1435,"centerY":970,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"LINE","ticket":55673,"id":"f940c8fb1d42b93c"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":1,"startX":-1435,"startY":970,"endX":-1472.8577,"endY":1007.8577,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55674,"id":"29c591b2df58de38"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":1,"startX":-1472.8577,"startY":1007.8577,"endX":-1472.8577,"endY":1008.061,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55738,"id":"9c65a606c08e3a76"}|||
+{"type":"LINE","ticket":55739,"id":"b6089330169c1cea"}|||
+{"type":"LINE","ticket":55740,"id":"bca0ffe5cd6fcf9c"}|||
+{"type":"LINE","ticket":55741,"id":"2ecf94c89e07f2dd"}|||
+{"type":"LINE","ticket":55749,"id":"3f74de9fa576cb94"}|||
+{"type":"LINE","ticket":55748,"id":"7c410a13191aa1d3"}|||
+{"type":"LINE","ticket":55750,"id":"b0760a44f771f6ca"}|||
+{"type":"LINE","ticket":55683,"id":"98bccfebf7d393cc"}|||
+{"type":"LINE","ticket":55687,"id":"dd6bdce8039c41c1"}|||
+{"type":"LINE","ticket":55753,"id":"071e9cc97b3e49b7"}|||
+{"type":"LINE","ticket":55751,"id":"4babc1581dcd639b"}|||
+{"type":"LINE","ticket":55698,"id":"4f2e2881a92dc5f4"}|||
+{"type":"LINE","ticket":55699,"id":"9fe311bb8f8561a1"}|||
+{"type":"LINE","ticket":55700,"id":"8f426ecf11670ded"}|||
+{"type":"LINE","ticket":55752,"id":"c3a81aa8630d4748"}|||
+{"type":"LINE","ticket":55704,"id":"7af48de48c146524"}|||
+{"type":"LINE","ticket":55705,"id":"ee65919f951dda06"}|||
+{"type":"LINE","ticket":55709,"id":"00940198edad1169"}|||
+{"type":"LINE","ticket":55710,"id":"d58fb55f1930ff76"}|||
+{"type":"LINE","ticket":55714,"id":"52de9f7ac736e305"}|||
+{"type":"LINE","ticket":55715,"id":"f3dec9948e23eb75"}|||
+{"type":"LINE","ticket":55718,"id":"05a5127833e59f51"}|||
+{"type":"LINE","ticket":55755,"id":"fc70aea24038809a"}|||
+{"type":"LINE","ticket":55754,"id":"cf84dca103997c79"}|||
+{"type":"LINE","ticket":55727,"id":"0cbe0336bc63e383"}|||
+{"type":"LINE","ticket":55728,"id":"cde05394f10e5974"}|||
+{"type":"LINE","ticket":55729,"id":"32cda14dac379972"}|||
+{"type":"LINE","ticket":55734,"id":"78e1bdd991fe6c27"}|||
+{"type":"LINE","ticket":55735,"id":"f63b194485c16a95"}|||
+{"type":"LINE","ticket":55736,"id":"ae03aaad3a73a09e"}|||
+{"type":"LINE","ticket":55737,"id":"bcb1f7b6b6a2ee90"}|||
+{"type":"VIA","ticket":55759,"id":"db5d2af4cd421637"}|||
+{"type":"LINE","ticket":55761,"id":"491e280485cae007"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1435,"startY":970,"endX":-1325,"endY":860,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55762,"id":"23fda1a3bfb35667"}|||
+{"type":"LINE","ticket":55764,"id":"03f7fac19f2d980b"}|||
+{"type":"LINE","ticket":55765,"id":"3d87cb1925965a9b"}|||
+{"type":"LINE","ticket":55766,"id":"81dc4af6491d7caa"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1438.061,"startY":1042.8577,"endX":-1540,"endY":1144.7967,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55767,"id":"952352f27ab307da"}|||
+{"type":"LINE","ticket":55768,"id":"7028450bbfdf8b05"}|||
+{"type":"LINE","ticket":55769,"id":"248ba3bfedb4406a"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1540,"startY":1380,"endX":-1040,"endY":1880,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55770,"id":"b2eeca9676a00edf"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1040,"startY":1880,"endX":-1040,"endY":3335,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55771,"id":"4a6f87492a4b85f4"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1540,"startY":1144.7967,"endX":-1540,"endY":1380,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55775,"id":"052025825facb710"}|||
+{"type":"LINE","ticket":55776,"id":"27dbd7077c047b7d"}|||
+{"type":"LINE","ticket":55777,"id":"d4a3abbab290a47e"}|||
+{"type":"LINE","ticket":55778,"id":"1a3d4bbe41c37212"}|||
+{"type":"LINE","ticket":55779,"id":"a3f8d7c90da07004"}|||
+{"type":"LINE","ticket":55780,"id":"1523d0b20f5de7c9"}|||
+{"type":"LINE","ticket":55781,"id":"39bedef8ef45fcad"}|||
+{"type":"LINE","ticket":55789,"id":"3f6acc20fe14cc2c"}|||
+{"type":"LINE","ticket":55790,"id":"3429dc058e17abf0"}|||
+{"type":"LINE","ticket":55791,"id":"a8b76b14053205b4"}|||
+{"type":"LINE","ticket":55792,"id":"b3dfe532c409aee3"}|||
+{"type":"LINE","ticket":55803,"id":"797f6f871e24d9cf"}|||
+{"type":"LINE","ticket":55804,"id":"a0cb4b15099018f8"}|||
+{"type":"LINE","ticket":55805,"id":"fbce5c1074f5e142"}|||
+{"type":"LINE","ticket":55806,"id":"db8ce5cce78defdb"}|||
+{"type":"LINE","ticket":55849,"id":"4f1d26caa1d4e226"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1435,"startY":970,"endX":-1575,"endY":1110,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55850,"id":"4abafcad0adb5a66"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1575,"startY":1110,"endX":-1575,"endY":1380,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55851,"id":"ae6470f1707be16e"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1575,"startY":1380,"endX":-1067.5,"endY":1887.5,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55852,"id":"5e4f8cf3edc3ddfa"}|||
+{"type":"LINE","ticket":55853,"id":"b24ee23281a8410a"}|||
+{"type":"VIA","ticket":77641,"id":"2fdbe2a3f8e0c449"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1040,"centerY":3390,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":55864,"id":"cf80f29eb410d399"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1465,"centerY":935,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":55865,"id":"9eefb307f2eef3b7"}|||
+{"type":"LINE","ticket":55867,"id":"08818a79fd636ab4"}|||
+{"type":"LINE","ticket":55868,"id":"392dae5927bb98fb"}|||
+{"type":"LINE","ticket":55869,"id":"6f5370cb4d244daf"}|||
+{"type":"LINE","ticket":55871,"id":"0c6a5938c1e6ed15"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1435,"startY":970,"endX":-1380,"endY":1025,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55872,"id":"e92e6f4d5329bfa4"}|||
+{"type":"LINE","ticket":55873,"id":"cab0ca8fc2e92128"}|||
+{"type":"LINE","ticket":55874,"id":"8ae77c480b8c238f"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-480,"startY":1025,"endX":-75,"endY":1430,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55875,"id":"43875625986b7ab7"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1380,"startY":1025,"endX":-480,"endY":1025,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55882,"id":"2894ad6bda892488"}|||
+{"type":"LINE","ticket":55883,"id":"0f4314df9751517b"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1325,"startY":417.9528,"endX":-1327.9528,"endY":415,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55884,"id":"d458dba85ccc2d03"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1325,"startY":417.9528,"endX":-1325,"endY":860,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55888,"id":"73adcb7efc276f47"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-1438.061,"startY":1042.8577,"endX":-382.1423,"endY":1042.8577,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55889,"id":"6df6030430853fc3"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-382.1423,"startY":1042.8577,"endX":-95,"endY":1330,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55890,"id":"4c751248888e879a"}||{"partitionId":"","groupId":0,"netName":"CAN1 H","layerId":1,"startX":-95,"startY":1330,"endX":-75,"endY":1330,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55894,"id":"2c4917c84e379aea"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1067.5,"startY":1887.5,"endX":-1067.5,"endY":3127.5,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55895,"id":"f09b158005e653fc"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-1067.5,"startY":3127.5,"endX":-944.605,"endY":3250.395,"width":10,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":55896,"id":"191c63848b930d9e"}||{"partitionId":"","groupId":0,"netName":"CAN1 L","layerId":2,"startX":-944.605,"startY":3250.395,"endX":-942.99,"endY":3250.395,"width":10,"locked":false,"zIndex":-1}|
+{"type":"TEARDROP","ticket":55909,"id":"524bc852d5c588cb"}||{"partitionId":"","netName":"CAN1 H","layerId":1,"path":[-1475.8661,1073.5917,"L",-1468.795,1080.6628,"ARC",48.8425,-1453.3723,1074.8723,"L",-1470.0756,1058.169,"ARC",48.8423,-1475.8661,1073.5917],"groupId":0,"refs":["81dc4af6491d7caa","15f8c0b2862b63b2e11"],"locked":false}|
+{"type":"TEARDROP","ticket":55910,"id":"af5545eabb0a4bf9"}||{"partitionId":"","netName":"CAN1 H","layerId":1,"path":[-1400.2558,1012.1237,"L",-1407.3269,1005.0526,"ARC",48.8425,-1422.7496,1010.8431,"L",-1406.0464,1027.5464,"ARC",48.8424,-1400.2558,1012.1237],"groupId":0,"refs":["8815914c918340a0","15f8c0b2862b63b2e11"],"locked":false}|
+{"type":"TEARDROP","ticket":55911,"id":"08f6de02cd237e2e"}||{"partitionId":"","netName":"CAN1 H","layerId":1,"path":[-1415.1965,1047.8577,"L",-1397.5189,1037.8577,"ARC",28.7103,-1412.5189,1034.0189,"L",-1430.1965,1051.6965,"ARC",28.7103,-1415.1965,1047.8577],"groupId":0,"refs":["73adcb7efc276f47","15f8c0b2862b63b2e11"],"locked":false}|
+{"type":"TEARDROP","ticket":55912,"id":"c779070263db3bdf"}||{"partitionId":"","netName":"CAN1 L","layerId":1,"path":[-1435.1542,977.2253,"L",-1442.2253,970.1542,"ARC",47.9288,-1457.5464,976.0464,"L",-1440.8431,992.7496,"ARC",49.7495,-1435.1542,977.2253],"groupId":0,"refs":["f940c8fb1d42b93c","15f8c0b2862b63b2e12"],"locked":false}|
+{"type":"TEARDROP","ticket":55913,"id":"0eaabc9a0e5aae68"}||{"partitionId":"","netName":"CAN1 H","layerId":1,"path":[-1432.9528,465.433,"L",-1422.9528,465.433,"ARC",53.1301,-1415.4528,450.433,"L",-1440.4528,450.433,"ARC",53.1301,-1432.9528,465.433],"groupId":0,"refs":["1253dd84fddd8798","1b4f681caf24387be23"],"locked":false}|
+{"type":"TEARDROP","ticket":55914,"id":"48d2c13d4ad8ac49"}||{"partitionId":"","netName":"CAN1 L","layerId":2,"path":[-1330,465.3729,"L",-1320,460.9437,-1319.8543,459.0856,-1319.4348,457.3519,-1318.7676,455.7248,-1317.8792,454.1863,-1316.7956,452.7186,-1315.5433,451.3039,-1312.6375,448.5619,-1305.9565,442.9276,-1302.6016,439.7496,-1301.0125,438.0079,-1299.5174,436.1406,-1352.482,440.5698,-1350.6371,442.2289,-1348.7417,443.7478,-1344.8926,446.4729,-1341.1221,448.9606,-1337.6174,451.4261,-1336.0232,452.7179,-1334.5656,454.0848,-1333.2681,455.5538,-1332.154,457.1519,-1331.2467,458.906,-1330.5697,460.8429,-1330.1463,462.9895,-1330,465.3729],"groupId":0,"refs":["d458dba85ccc2d03","1b4f681caf24387be24"],"locked":false}|
+{"type":"TEARDROP","ticket":55915,"id":"31294eb73c93e29c"}||{"partitionId":"","netName":"CAN1 H","layerId":2,"path":[-970.1931,3324.7371,"L",-950.6221,3319.3081,"ARC",28.7103,-937.301,3311.416,"L",-962.301,3311.416,"ARC",28.7103,-970.1931,3324.7371],"groupId":0,"refs":["4c4f85bcfb2e48df","42b25a88c6270ce5e11"],"locked":false}|
+{"type":"TEARDROP","ticket":55916,"id":"d6d319136364b0d7"}||{"partitionId":"","netName":"CAN1 L","layerId":2,"path":[-957.2371,3230.6919,"L",-976.8081,3225.2629,"ARC",28.7103,-968.916,3238.584,"L",-943.916,3238.584,"ARC",28.7103,-957.2371,3230.6919],"groupId":0,"refs":["f09b158005e653fc","42b25a88c6270ce5e12"],"locked":false}|
+{"type":"TEARDROP","ticket":56284,"id":"c0701343d430ed15"}|||
+{"type":"TEARDROP","ticket":56285,"id":"5b493e6d85878dc1"}|||
+{"type":"TEARDROP","ticket":55919,"id":"cddaec0265762795"}||{"partitionId":"","netName":"CAN1 H","layerId":1,"path":[-1035,3318.652,"L",-1045,3318.652,-1045.0711,3319.9679,-1045.2795,3321.1438,-1046.0791,3323.2039,-1047.3407,3325.0895,-1049.0059,3327.0575,-1030.9941,3327.0575,-1032.6593,3325.0895,-1033.9209,3323.2039,-1034.7205,3321.1438,-1034.9289,3319.9679,-1035,3318.652],"groupId":0,"refs":["b2eeca9676a00edf","a3d4524c705bb089"],"locked":false}|
+{"type":"TEARDROP","ticket":55920,"id":"53fe7060208e3893"}||{"partitionId":"","netName":"CAN1 H","layerId":2,"path":[-1023.652,3340,"L",-1023.652,3330,-1024.9679,3329.9289,-1026.1438,3329.7205,-1028.2039,3328.9209,-1030.0895,3327.6593,-1032.0575,3325.9941,-1032.0575,3344.0059,-1030.0895,3342.3407,-1028.2039,3341.0791,-1026.1438,3340.2795,-1024.9679,3340.0711,-1023.652,3340],"groupId":0,"refs":["f9eb7c2ea4291df7","a3d4524c705bb089"],"locked":false}|
+{"type":"TEARDROP","ticket":55921,"id":"24c5ac325df5f171"}||{"partitionId":"","netName":"CAN1 L","layerId":1,"path":[-1450.0953,978.0243,"L",-1443.0243,985.0953,-1442.0435,984.2151,-1441.0646,983.531,-1439.0425,982.6397,-1436.8172,982.1985,-1434.248,981.9843,-1446.9843,969.248,-1447.1985,971.8172,-1447.6397,974.0425,-1448.531,976.0646,-1449.2151,977.0435,-1450.0953,978.0243],"groupId":0,"refs":["f940c8fb1d42b93c","88f6c61e826aa605"],"locked":false}|
+{"type":"TEARDROP","ticket":55922,"id":"eb6047f3cf3034ea"}||{"partitionId":"","netName":"CAN1 L","layerId":2,"path":[-1450.0953,978.0243,"L",-1443.0243,985.0953,-1442.0435,984.2151,-1441.0646,983.531,-1439.0425,982.6397,-1436.8172,982.1985,-1434.248,981.9843,-1446.9843,969.248,-1447.1985,971.8172,-1447.6397,974.0425,-1448.531,976.0646,-1449.2151,977.0435,-1450.0953,978.0243],"groupId":0,"refs":["4f1d26caa1d4e226","88f6c61e826aa605"],"locked":false}|
+{"type":"TEARDROP","ticket":55923,"id":"62e9fc710f445d14"}||{"partitionId":"","netName":"CAN1 L","layerId":2,"path":[-1426.9757,985.0953,"L",-1419.9047,978.0243,-1420.7849,977.0435,-1421.469,976.0646,-1422.3603,974.0425,-1422.8015,971.8172,-1423.0157,969.248,-1435.752,981.9843,-1433.1828,982.1985,-1430.9575,982.6397,-1428.9354,983.531,-1427.9565,984.2151,-1426.9757,985.0953],"groupId":0,"refs":["0c6a5938c1e6ed15","88f6c61e826aa605"],"locked":false}|
+{"type":"TEARDROP","ticket":55924,"id":"4019d067e0ccb5b9"}||{"partitionId":"","netName":"CAN1 L","layerId":2,"path":[-1419.9047,961.9757,"L",-1426.9757,954.9047,-1427.9565,955.7849,-1428.9354,956.469,-1430.9575,957.3603,-1433.1828,957.8015,-1435.752,958.0157,-1423.0157,970.752,-1422.8015,968.1828,-1422.3603,965.9575,-1421.469,963.9354,-1420.7849,962.9565,-1419.9047,961.9757],"groupId":0,"refs":["491e280485cae007","88f6c61e826aa605"],"locked":false}|
+{"type":"IMAGE","ticket":77634,"id":"0012bff6e7388ab9"}||{"partitionId":"","groupId":0,"layerId":3,"startX":-2455,"startY":1295,"width":440,"height":450,"angle":0,"mirror":false,"path":[[-515,809.411,"L",-515,807.822,-453.3305,715.161,-391.6609,622.5,-390.5805,620.4976,-389.5,618.4951,-358.5785,571.9976,-327.6569,525.5,-314.7114,506.0286,-301.7659,486.5571,-281.652,464.5286,-261.538,442.5,-245.019,424.4719,-228.5,406.4437,-203.5,379.0353,-178.5,351.627,-161,332.4774,-143.5,313.3278,-122.5,290.2213,-101.5,267.1147,128.75,267.0574,359,267,359,267.9181,359,268.8362,342.75,286.6942,326.5,304.5522,256.0291,382.0261,185.5581,459.5,173.7791,472.4271,162,485.3543,162,486.1771,162,487,165.25,487.0094,168.5,487.0188,403.2358,487.0094,637.9715,486.9999,642.2358,486.0447,646.5,485.0894,653,483.6239,659.5,482.1584,664.5,480.6906,669.5,479.2227,674.5646,477.2653,679.6293,475.3079,685.5573,472.0546,691.4853,468.8013,698.422,464.1506,705.3588,459.5,713.2308,452.0977,721.1028,444.6955,727.334,436.9075,733.5652,429.1195,735.9167,424.8097,738.2683,420.5,741.0159,415.3731,743.7636,410.2463,745.0026,406.3731,746.2416,402.5,747.1208,401.55,748,400.6,748,398.5,748,396.4,748.839,395.45,749.678,394.5,750.9202,388.5,752.1625,382.5,753.143,378.4935,754.1235,374.4871,753.6968,354.9935,753.27,335.5,752.2306,330.5,751.1911,325.5,747.9791,316,744.7672,306.5,741.3089,299.5,737.8507,292.5,732.1754,284.0481,726.5,275.5963,717,266.0099,707.5,256.4235,701,251.8209,694.5,247.2183,690,244.5731,685.5,241.9279,682,240.4015,678.5,238.875,675.5,237.5196,672.5,236.1642,668.5,234.6808,664.5,233.1974,655.5,231.1651,646.5,229.1329,640.4398,228.0665,634.3796,227,166.2598,227,-301.86,227,-303.9007,220.25,-305.9413,213.5,-308.4973,204,-311.0532,194.5,-313.0957,187,-315.1381,179.5,-315.9787,176.5,-316.8193,173.5,-318.9393,166,-321.0592,158.5,-321.4427,157,-321.8261,155.5,-324.5519,145.5,-327.2776,135.5,-328.9414,129.2808,-330.6051,123.0616,-331.3025,122.3641,-332,121.6667,-332,118.5,-332,115.3333,-332.6975,114.6359,-333.3949,113.9384,-335.2268,107.2192,-337.0587,100.5,-340.067,89.5,-343.0754,78.5,-344.9591,71.5,-346.8428,64.5,-348.4524,58.5,-350.062,52.5,-352.0252,46,-353.9885,39.5,-356.5364,30,-359.0844,20.5,-359.3877,18.4044,-359.6911,16.3089,-360.2782,15.3588,-360.8654,14.4088,-363.0142,6.4544,-365.163,-1.5,-367.0264,-8.5,-368.8897,-15.5,-371.9768,-26.5,-375.0638,-37.5,-377.5828,-47.5,-380.1018,-57.5,-380.9731,-59.5,-381.8444,-61.5,-382.5191,-64.5,-383.1938,-67.5,-383.6561,-69.9689,-384.1185,-72.4379,-384.9336,-73.4689,-385.7487,-74.5,-386.2921,-77.5,-386.8354,-80.5,-387.8613,-84,-388.8872,-87.5,-389.9784,-91.5,-391.0697,-95.5,-391.4489,-97.5,-391.8281,-99.5,-394.475,-108.5,-397.1218,-117.5,-399.13,-125,-401.1381,-132.5,-401.9787,-135.5,-402.8193,-138.5,-404.9419,-146,-407.0645,-153.5,-409.9235,-164,-412.7824,-174.5,-414.9747,-182,-417.1671,-189.5,-417.6517,-192.5,-418.1363,-195.5,-418.9754,-197.5,-419.8145,-199.5,-421.0197,-204.5,-422.2249,-209.5,-424.1248,-216,-426.0248,-222.5,-429.6089,-235,-433.1931,-247.5,-434.007,-251,-434.8209,-254.5,-436.4783,-261,-438.1357,-267.5,-438.9926,-269.5,-439.8494,-271.5,-440.3243,-274,-440.7992,-276.5,-443.4095,-286,-446.0199,-295.5,-448.5579,-304.5,-451.0959,-313.5,-452.6158,-319.5,-454.1357,-325.5,-454.9926,-327.5,-455.8494,-329.5,-456.3213,-332,-456.7932,-334.5,-458.9262,-342,-461.0592,-349.5,-461.4415,-351,-461.8237,-352.5,-464.4678,-362,-467.1118,-371.5,-468.9773,-378.5,-470.8428,-385.5,-472.4651,-391.5,-474.0873,-397.5,-475.1579,-401.5,-476.2284,-405.5,-476.7564,-407,-477.2843,-408.5,-480.026,-418.5,-482.7677,-428.5,-484.9514,-436,-487.1352,-443.5,-487.9885,-447,-488.8418,-450.5,-490.8658,-458,-492.8897,-465.5,-496.0006,-476.5,-499.1114,-487.5,-500.5748,-493.5,-502.0381,-499.5,-502.3917,-500.5,-502.7454,-501.5,-502.9372,-502.2315,-503.129,-502.963,-504.1193,-506.2315,-505.1097,-509.5,-505.5171,-511.3523,-505.9245,-513.2045,-507.8848,-519.8523,-509.845,-526.5,-512.4758,-536,-515.1067,-545.5,-515.4643,-547,-515.822,-548.5,-517.9712,-556.5,-520.1204,-564.5,-522.6851,-573,-525.2498,-581.5,-525.7394,-585,-526.229,-588.5,-527.7297,-590.206,-529.2304,-591.912,-540.716,-597.456,-552.2017,-603,-552.8509,-603.0037,-553.5,-603.0074,-566,-609.1316,-578.5,-615.2558,-583,-617.1692,-587.5,-619.0826,-594.2247,-622.2913,-600.9494,-625.5,-600.9747,-626.2419,-601,-626.9837,-362.0615,-626.9959,-123.123,-627.008,-122.6154,-626.1867,-122.1078,-625.3653,-119.9198,-617.4327,-117.7319,-609.5,-115.3267,-601,-112.9214,-592.5,-110.8931,-585.5,-108.8648,-578.5,-108.022,-575,-107.1791,-571.5,-105.5217,-565,-103.8643,-558.5,-103.0079,-556.5,-102.1516,-554.5,-99.9894,-545.5,-97.8272,-536.5,-96.0074,-530.5,-94.1876,-524.5,-91.0333,-512.5,-87.879,-500.5,-87.0148,-498.5,-86.1506,-496.5,-85.668,-494,-85.1854,-491.5,-83.5186,-485,-81.8518,-478.5,-81.2665,-477,-80.6812,-475.5,-77.8102,-465,-74.9392,-454.5,-72.9274,-447,-70.9156,-439.5,-70.0481,-436.5,-69.1807,-433.5,-67.0731,-426,-64.9655,-418.5,-61.9708,-407.5,-58.9761,-396.5,-58.5799,-394.9289,-58.1838,-393.3578,-56.4896,-387.9289,-54.7955,-382.5,-53.9769,-379,-53.1582,-375.5,-51.1342,-368,-49.1103,-360.5,-46.0168,-349.5,-42.9233,-338.5,-40.8941,-331.5,-38.8648,-324.5,-38.0327,-321,-37.2005,-317.5,-35.0327,-310,-32.8648,-302.5,-32.0327,-299,-31.2005,-295.5,-29.068,-288,-26.9355,-280.5,-23.9383,-269.5,-20.941,-258.5,-19.3964,-252.5,-17.8518,-246.5,-17.3613,-245,-16.8709,-243.5,-16.871,-243.2685,-16.871,-243.037,-15.8807,-239.7685,-14.8903,-236.5,-14.4593,-234.5254,-14.0283,-232.5509,-12.1327,-226.5254,-10.2371,-220.5,-8.0428,-211.5,-5.8484,-202.5,-4.9939,-200.5,-4.1393,-198.5,-2.8871,-193,-1.635,-187.5,-0.8175,-186.55,0,-185.6,0.021,-183.55,0.042,-181.5,2.5854,-173,5.1288,-164.5,5.5503,-162.5,5.9718,-160.5,8.5651,-151.5,11.1583,-142.5,11.9862,-139,12.814,-135.5,14,-132,15.186,-128.5,16.0034,-125,16.8209,-121.5,18.4783,-115,20.1357,-108.5,21.0096,-106.5,21.8835,-104.5,22.5187,-101.2615,23.1539,-98.0229,23.9764,-97.5146,24.799,-97.0062,336.1495,-96.9943,647.5,-96.9824,651,-96.0685,654.5,-95.1547,664,-94.5767,673.5,-93.9987,681.5,-93.0225,689.5,-92.0462,696.5,-91.1044,703.5,-90.1626,712,-88.5039,720.5,-86.8452,724,-86.0051,727.5,-85.165,732,-84,736.5,-82.835,740,-81.9788,743.5,-81.1226,754,-78.046,764.5,-74.9695,767.5,-73.9224,770.5,-72.8753,779,-69.8735,787.5,-66.8716,791.7391,-64.9358,795.9782,-63,796.8119,-63,797.6456,-63,803.8387,-60,810.0319,-57,810.7926,-57,811.5534,-57,826.0267,-49.7225,840.5,-42.445,843,-40.8285,845.5,-39.2121,850,-36.8242,854.5,-34.4362,858.7301,-31.7181,862.9603,-29,863.3805,-29,863.8008,-29,876.1504,-20.7351,888.5,-12.4703,894.3653,-7.9851,900.2305,-3.5,902.4455,-2,904.6604,-0.5,910.0802,3.9723,915.5,8.4445,927.5,19.1413,939.5,29.838,949.5857,40.169,959.6714,50.5,967.0935,59,974.5156,67.5,981.1223,76,987.729,84.5,995.6279,95.5,1003.5268,106.5,1008.0134,113.7812,1012.5,121.0624,1015.703,126.2812,1018.906,131.5,1030.3577,154.1621,1041.8094,176.8242,1042.5442,179.1621,1043.2789,181.5,1045.5532,186.5,1047.8275,191.5,1049.9394,197.5,1052.0512,203.5,1052.96,205.5,1053.8687,207.5,1055.8311,213.5,1057.7934,219.5,1061.0016,231.5,1064.2098,243.5,1065.0296,245.5,1065.8494,247.5,1066.4864,250.5,1067.1234,253.5,1068.0158,258,1068.9082,262.5,1069.9582,267.5,1071.0083,272.5,1072.096,279,1073.1836,285.5,1074.0908,292,1074.9981,298.5,1076.1341,308,1077.2701,317.5,1077.2894,357,1077.3086,396.5,1076.2507,406.5,1075.1928,416.5,1074.61,418.5,1074.0273,420.5,1073.5685,424.5,1073.1097,428.5,1072.059,435,1071.0083,441.5,1070.0921,446,1069.1759,450.5,1068.1594,455.5,1067.1429,460.5,1066.1446,464,1065.1464,467.5,1062.1823,479,1059.2182,490.5,1056.537,498.5,1053.8559,506.5,1050.8082,514.5,1047.7605,522.5,1045.8803,526.7391,1044,530.9782,1044,532.0027,1044,533.0271,1043.0598,534.7636,1042.1196,536.5,1037.9478,545.5,1033.776,554.5,1031.5939,559,1029.4117,563.5,1027.8323,566,1026.2529,568.5,1022.2758,576,1018.2988,583.5,1013.3174,592,1008.336,600.5,1002.5261,609,996.7161,617.5,994.5399,620.5,992.3636,623.5,985.2441,633.0338,978.1246,642.5677,969.4669,652.5338,960.8092,662.5,947.6546,675.8275,934.5,689.155,924,698.4077,913.5,707.6605,901,717.174,888.5,726.6875,876,735.0821,863.5,743.4767,861.5,744.6991,859.5,745.9216,858,746.6501,856.5,747.3787,851.5,750.3754,846.5,753.3721,827.5,763.0397,808.5,772.7074,806,773.4931,803.5,774.2789,798.5,776.5225,793.5,778.7662,785.4149,781.8831,777.3298,785,776.1513,785,774.9729,785,773.2364,785.9772,771.5,786.9544,763.5,789.5896,755.5,792.2248,748,794.1815,740.5,796.1381,737,797.1445,733.5,798.1508,729.5,798.9464,725.5,799.7419,717.5,801.3678,709.5,802.9937,704.5,803.9581,699.5,804.9224,696,805.5668,692.5,806.2113,685,807.1607,677.5,808.1102,672.6445,808.4606,667.789,808.811,666.6945,809.9055,665.6,811,75.3,811,-515,811,-515,809.411],[708.5,-127.9958,"L",705.5,-128.8336,698.582,-130.0588,691.664,-131.2839,687.582,-131.4702,683.5,-131.6565,681,-132.3263,678.5,-132.996,670.5,-133.6329,662.5,-134.2698,466,-134.635,269.5,-135.0003,268.1754,-135.4974,266.8508,-135.9945,276.6961,-146.7472,286.5414,-157.5,380.9399,-261,475.3384,-364.5,481.4204,-371,487.5024,-377.5,507.5634,-399.5,527.6243,-421.5,532.8434,-427.295,538.0624,-433.0901,537.4722,-434.045,536.882,-435,348.941,-435,161,-435,161.0367,-435.75,161.0733,-436.5,182.2867,-446.8306,203.5,-457.1612,236.5,-473.428,269.5,-489.6947,311.5,-510.4274,353.5,-531.16,386.5,-547.4404,419.5,-563.7207,463.5,-585.4364,507.5,-607.1522,534.5,-620.4489,561.5,-633.7457,611.5,-658.4381,661.5,-683.1306,694.5,-699.4126,727.5,-715.6947,769.5,-736.4224,811.5,-757.15,840.5,-771.4433,869.5,-785.7366,917.5,-809.4271,965.5,-833.1176,997,-848.711,1028.5,-864.3045,1042.8158,-871.2531,1057.1316,-878.2017,1057.5596,-877.7737,1057.9876,-877.3457,1042.3156,-860.4229,1026.6436,-843.5,967.5158,-779.5,908.3879,-715.5,882.5028,-687.5,856.6178,-659.5,821.0589,-621.0495,785.5,-582.5989,770.75,-566.6174,756,-550.6358,756,-549.8179,756,-549,921.75,-548.871,1087.5,-548.7419,1092,-548.8994,1096.5,-549.0568,1099.1859,-548.2784,1101.8718,-547.5,1088.1859,-532.4694,1074.5,-517.4388,1024.4674,-462.4694,974.4347,-407.5,923.9674,-352.0449,873.5,-296.5899,796.5888,-212.0449,719.6777,-127.5,715.5888,-127.329,711.5,-127.158,708.5,-127.9958]],"locked":false,"specialColor":null}|
+{"type":"VIA","ticket":77645,"id":"e0fdecb4a0ca0891"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1760,"centerY":1380,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":77646,"id":"1305a18336960daf"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1760,"centerY":900.7645,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":77647,"id":"61680a0755017bd9"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1350,"centerY":2080,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":77648,"id":"3f09817dfd1a0537"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-860,"centerY":2090,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":77649,"id":"f22a5d89138c2359"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-1320,"centerY":3120,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}|
+{"type":"VIA","ticket":77650,"id":"8292099ff782ef17"}||{"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":-75,"centerY":1545,"holeDiameter":12.0078,"viaDiameter":24.0158,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}
